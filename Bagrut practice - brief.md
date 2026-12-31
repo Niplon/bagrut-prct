@@ -2,7 +2,7 @@
 
 An online practice for Israeli high school students before the winter English Bagrut on January 20 and 21, 2027. It covers papers A, C, E and G, for 3, 4 and 5 points. A student opens it on a phone or a school computer, reads a text, listens to it, answers exam-style questions and gets feedback on the spot.
 
-The live copy is a claude.ai page: https://claude.ai/artifact/HfQN1cTgWUQPWSXvPybu1F (private until its owner shares it). The code here is the same version, from December 31, 2026.
+The live site is https://niplon.github.io/bagrut-prct/. GitHub Pages publishes it from the `main` branch, so every push to `main` goes live. An older copy on claude.ai is no longer updated.
 
 ## Who it is for
 
@@ -41,7 +41,7 @@ npm start        # opens site/ on a local address
 npm test         # goes through all 8 practices in both modes
 ```
 
-It can be hosted anywhere that serves static files. Add `#a1`, `#g2` and so on to the address to open one practice directly.
+It can be hosted anywhere that serves static files. Add `#a1`, `#g2` and so on to the address to open one practice directly, for example https://niplon.github.io/bagrut-prct/#a1.
 
 ## How it is built
 
@@ -52,6 +52,7 @@ content/build.py      content.py -> site/data.js and content/script.json
 content/record.py     records the read-aloud files that are new or changed
 content/times.json    when each sentence starts in a recording, for the moving highlight
 content/recorded.json what has been recorded, so only changes are recorded again
+index.html            sends visitors from the top address to site/, for GitHub Pages
 site/index.html       the page and its CSS
 site/app.js           all the behavior and the Hebrew and English interface text
 site/data.js          made by build.py. Don't edit it by hand.
@@ -63,8 +64,9 @@ To change a text or a question: edit `content/content.py`, run `python content/c
 
 ## Not done yet
 
-- It has not been opened in a real browser. The logic passes its test, and the layout was only checked on drawings at 390 and 1280 px. Check a phone first: the split screen, the keyboard over the answer box, and the sound.
-- Nobody has listened to the recordings.
+- It has not been tried on a real phone. The layout was checked in desktop Chrome at 320, 360, 390 and 1280 px wide. Check on an iPhone and an Android phone that the keyboard doesn't cover the answer box, and that the sound plays.
+- `npm test` checks the logic, not the layout. After a design change, look at the page at phone size.
+- Nobody has listened to the recordings for quality. All 135 files load.
 - The day of each paper (A and E on January 20, C and G on January 21) comes from exam-prep sites. It wasn't confirmed on a Ministry page.
 - The real E and G papers have line numbers beside the text. Here the questions point to paragraphs only.
 - The teacher can't see results unless a student sends them.
