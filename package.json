@@ -1,0 +1,16 @@
+{
+  "name": "bagrut-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online practice for the English Bagrut, papers A, C, E and G",
+  "scripts": {
+    "start": "npx serve site",
+    "check": "python content/check.py",
+    "build": "python content/build.py",
+    "record": "python content/record.py",
+    "test": "node test/run.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
