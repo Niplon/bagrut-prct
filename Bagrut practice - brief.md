@@ -10,16 +10,16 @@ Grades 11 and 12, Hebrew speakers. Many have dyslexia, attention difficulties or
 
 ## What is in it
 
-Two full practices for each paper, 100 points each, in the format of the Ministry's 2026 papers.
+Four full practices for each paper, 100 points each, with the times and points of the Ministry's winter 2026 papers. Practice 3 follows the kinds of topics and questions in the 2025 papers, and practice 4 those of summer 2024.
 
 | Paper | Points level | Time | Content | Practices |
 |---|---|---|---|---|
-| A (16381) | 3 | 75 min | Two texts of about 200 words, 14–15 questions | `a1`, `a2` |
-| C (16382) | 3, 4 | 90 min | One text of about 315 words (70) and an opinion essay of 70–90 words (30) | `c1`, `c2` |
-| E (16471) | 4, 5 | 75 min | One text of about 400 words (70) and five vocabulary matching questions (30) | `e1`, `e2` |
-| G (16582) | 5 | 105 min | One text of about 480 words (60) and an opinion essay of 120–140 words (40) | `g1`, `g2` |
+| A (16381) | 3 | 75 min | Two texts of about 200 words, 14–15 questions | `a1` to `a4` |
+| C (16382) | 3, 4 | 90 min | One text of about 315 words (70) and an opinion essay of 70–90 words (30) | `c1` to `c4` |
+| E (16471) | 4, 5 | 75 min | One text of about 400 words (70) and five vocabulary matching questions (30) | `e1` to `e4` |
+| G (16582) | 5 | 105 min | One text of about 480 words (60) and an opinion essay of 120–140 words (40) | `g1` to `g4` |
 
-All texts and questions are original. They follow the format of the real papers and don't copy them. The real 2026 papers are linked on the first screen.
+All texts and questions are original. They follow the format of the real papers and don't copy them. The real papers from 2024, 2025 and 2026 are linked on the first screen.
 
 **Practice mode:** check after every question. A wrong choice gets a reason (not in the paragraph, different from the text, a word trap, another paragraph) and a second try for half the points. Hints show the paragraph, the sentence, and in A and C a Hebrew translation of the question.
 
@@ -38,7 +38,7 @@ It is a static site with no build tools.
 ```
 npm install
 npm start        # opens site/ on a local address
-npm test         # goes through all 8 practices in both modes
+npm test         # goes through all 16 practices in both modes
 ```
 
 It can be hosted anywhere that serves static files. Add `#a1`, `#g2` and so on to the address to open one practice directly, for example https://niplon.github.io/bagrut-prct/#a1.
@@ -56,7 +56,7 @@ index.html            sends visitors from the top address to site/, for GitHub P
 site/index.html       the page and its CSS
 site/app.js           all the behavior and the Hebrew and English interface text
 site/data.js          made by build.py. Don't edit it by hand.
-site/audio/           135 MP3 files
+site/audio/           270 MP3 files
 test/run.js           the test
 ```
 
@@ -66,7 +66,8 @@ To change a text or a question: edit `content/content.py`, run `python content/c
 
 - It has not been tried on a real phone. The layout was checked in desktop Chrome at 320, 360, 390 and 1280 px wide. Check on an iPhone and an Android phone that the keyboard doesn't cover the answer box, and that the sound plays.
 - `npm test` checks the logic, not the layout. After a design change, look at the page at phone size.
-- Nobody has listened to the recordings for quality. All 135 files load.
+- Nobody has listened to the recordings for quality. All 270 files load.
+- No teacher has checked practices 3 and 4 yet.
 - The day of each paper (A and E on January 20, C and G on January 21) comes from exam-prep sites. It wasn't confirmed on a Ministry page.
 - The real E and G papers have line numbers beside the text. Here the questions point to paragraphs only.
 - The teacher can't see results unless a student sends them.
@@ -76,4 +77,4 @@ To change a text or a question: edit `content/content.py`, run `python content/c
 - The Ministry's exam archive: https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/bagrut-archives/
 - The Ministry's 2027 focus page, with the paper C topics: https://meyda.education.gov.il/files/portal_talmidim/mikud/2027/english.pdf
 - Essay length deductions: https://meyda.education.gov.il/files/Pop/0files/english/Chativa-Elyona/GeneralGuidelineswithclarifications25.pdf
-- The vocabulary in paper E comes from Band III Core I, lists A and B.
+- The vocabulary in paper E comes from Band III Core I, lists A and B (`e1`, `e2`), and from the vocabulary parts of the real 2024 and 2025 papers (`e3`, `e4`). The definitions are ours.

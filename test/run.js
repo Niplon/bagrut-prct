@@ -1,7 +1,7 @@
 // Clicks through every practice in both modes, with the correct answers, and checks the scoring.
 // npm test, or: node test/run.js a1,g2
 const { JSDOM } = require('jsdom'), fs = require('fs');
-const path = require('path'), dir = path.join(__dirname, '..', 'site') + path.sep, errs = [], ids = process.argv[2] ? process.argv[2].split(',') : ['a1', 'a2', 'c1', 'c2', 'e1', 'e2', 'g1', 'g2'];
+const path = require('path'), dir = path.join(__dirname, '..', 'site') + path.sep, errs = [], ids = process.argv[2] ? process.argv[2].split(',') : ['a', 'c', 'e', 'g'].flatMap(p => [1, 2, 3, 4].map(n => p + n));
 const ok = (c, m) => { if (!c) errs.push('FAIL ' + m); };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 function mk(ls) {
@@ -21,9 +21,9 @@ function mk(ls) {
     const w = mk(), $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelectorAll(s)];
     const click = s => { const e = typeof s === 'string' ? $(s) : s; if (!e) { errs.push(id + mode + ' missing ' + s); return; } e.dispatchEvent(new w.MouseEvent('click', { bubbles: true })); };
     const type = (e, v) => { e.value = v; e.dispatchEvent(new w.Event('input', { bubbles: true })); };
-    ok($$('.book').length === 4, 'books'); click(`[data-go="${id}"]`); await sleep(5); ok($('.start'), 'start ' + id); click(`[data-mode="${mode}"]`); ok($('.text h2'), 'read');
+    ok($$('.book').length === 4, 'books'); click(`[data-go="${id}"]`); for (let t = 0; t < 400 && !$('.start'); t++) await sleep(5); ok($('.start'), 'start ' + id); click(`[data-mode="${mode}"]`); ok($('.text h2'), 'read');
     const S = w.SETS.find(s => s.id === id), all = [...S.parts.flatMap(p => p.qs), ...(S.vocab || [])];
-    const gl = $$('.gl').length; ok(gl === S.parts[0].gloss.length, `${id} gloss ${gl}/${S.parts[0].gloss.length}`);
+    const gl = $$('.gl').length; ok(w.SETS.length === 16, 'sets'); ok(gl === S.parts[0].gloss.length, `${id} gloss ${gl}/${S.parts[0].gloss.length}`);
     click('.gl'); ok($('.tip') && $('.tip').textContent, 'tip'); click('[data-au]'); await sleep(1); ok(/audio\/.*mp3/.test(w._played), 'audio');
     let seen = 0;
     for (let g = 0; g < 60; g++) {

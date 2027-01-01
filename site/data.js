@@ -3324,6 +3324,3296 @@ const SETS = [
    ],
    "model": "In my opinion, it is better to live in a small village than in a big city. First of all, life in a village is quieter and healthier. There is less traffic, the air is cleaner, and children can play outside safely. For example, my cousins live in a village in the Galilee, and they ride their bikes to school every day. In addition, people in a village know one another. When someone is ill, the neighbors bring food and offer help. However, some people say that there are not enough jobs in villages. This was a real problem in the past, but today many people can work from home. In conclusion, although a big city has more cinemas and shops, I would rather live in a quiet place."
   }
+ },
+ {
+  "id": "a3",
+  "paper": "A",
+  "n": 3,
+  "parts": [
+   {
+    "title": "A Boat Full of Books",
+    "paras": [
+     [
+      "Elin Berg is a librarian in Norway.",
+      "Many people in her area live on small islands, and there are no libraries or bookstores there.",
+      "So every week, Elin puts 2,000 books on a boat and takes them to the islands.",
+      "People wait for her near the water, even when it rains."
+     ],
+     [
+      "The boat visits ten islands.",
+      "On every island, it stops for two hours.",
+      "People come on the boat, choose books and drink hot chocolate.",
+      "Children can also listen to a story.",
+      "“The children run to the boat when they see it,” says Elin.",
+      "“For them, it is the best day of the week.”"
+     ],
+     [
+      "Last winter, there was a big storm, and the boat could not leave for three weeks.",
+      "Elin was worried because many old people on the islands live alone.",
+      "So she called them every evening and read to them on the phone.",
+      "“Some of them asked me to read the same story again and again,” she says."
+     ],
+     [
+      "Now the boat is old, and the engine often stops working.",
+      "Elin needs money to fix it.",
+      "People on the islands want to help.",
+      "They are going to sell cakes and fish at a market in the spring.",
+      "“They do not want to lose their library,” says Elin.",
+      "“And I do not want to lose my readers.”"
+     ]
+    ],
+    "gloss": [
+     [
+      "librarian",
+      "ספרנית"
+     ],
+     [
+      "islands",
+      "איים"
+     ],
+     [
+      "bookstores",
+      "חנויות ספרים"
+     ],
+     [
+      "choose",
+      "לבחור"
+     ],
+     [
+      "storm",
+      "סערה"
+     ],
+     [
+      "worried",
+      "מודאגת"
+     ],
+     [
+      "alone",
+      "לבד"
+     ],
+     [
+      "engine",
+      "מנוע"
+     ],
+     [
+      "fix",
+      "לתקן"
+     ],
+     [
+      "market",
+      "שוק"
+     ],
+     [
+      "lose",
+      "לאבד"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 1,
+      "q": "What do we learn about the islands from paragraph I?",
+      "o": [
+       "It never rains there.",
+       "They have no libraries.",
+       "Elin lives on one of them."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "O",
+       "",
+       "N"
+      ],
+      "ev": [
+       1
+      ],
+      "why": "כתוב שאין שם ספריות ואין חנויות ספרים. על הגשם כתוב דווקא שהוא יורד.",
+      "he": "מה לומדים על האיים מפסקה I?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 1,
+      "q": "How does Elin take the books to the islands?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "On a boat.",
+      "ok": [
+       [
+        [
+         "boat|ship"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "How שואל איך. במשפט כתוב על מה היא שמה את הספרים.",
+      "he": "איך Elin מביאה את הספרים לאיים?"
+     },
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 2,
+      "q": "What do we learn about the boat from paragraph II?",
+      "o": [
+       "Who built it.",
+       "How much it costs.",
+       "How long it stops on every island."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "N",
+       "N",
+       ""
+      ],
+      "ev": [
+       1
+      ],
+      "why": "two hours אומר כמה זמן: How long.",
+      "he": "מה לומדים על הסירה מפסקה II?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 2,
+      "q": "What can people drink on the boat?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "Hot chocolate.",
+      "ok": [
+       [
+        [
+         "chocolate"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "המילה drink מופיעה גם בשאלה וגם בטקסט.",
+      "he": "מה אפשר לשתות על הסירה?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 3,
+      "q": "Why was Elin worried?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because many old people"
+      ],
+      "ans": "live alone.",
+      "ok": [
+       [
+        [
+         "alone"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "המילה because נותנת את הסיבה. ממשיכים את המשפט עד הסוף.",
+      "he": "למה Elin הייתה מודאגת?"
+     },
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 3,
+      "q": "What did Elin do when the boat could not leave?",
+      "o": [
+       "She read to people on the phone.",
+       "She visited old people in their homes.",
+       "She wrote a story about the storm."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "N",
+       "T"
+      ],
+      "ev": [
+       2
+      ],
+      "why": "הסירה לא יצאה, לכן היא לא יכלה לבקר. היא התקשרה וקראה בטלפון.",
+      "he": "מה עשתה Elin כשהסירה לא יכלה לצאת?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 4,
+      "q": "Why does Elin need money?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "To"
+      ],
+      "ans": "fix the boat (the engine).",
+      "ok": [
+       [
+        [
+         "fix|repair"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "אחרי To בא פועל. המילה it בטקסט היא המנוע של הסירה.",
+      "he": "למה Elin צריכה כסף?"
+     },
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 4,
+      "q": "What are the people on the islands going to do in the spring?",
+      "o": [
+       "Buy a new boat.",
+       "Sell food at a market.",
+       "Open a library."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "N",
+       "",
+       "T"
+      ],
+      "ev": [
+       3
+      ],
+      "why": "cakes and fish הם אוכל: food.",
+      "he": "מה אנשי האיים הולכים לעשות באביב?"
+     }
+    ]
+   },
+   {
+    "title": "The Soup Competition",
+    "paras": [
+     [
+      "Every November, the town of Darby in Canada has a soup competition.",
+      "Anyone can take part, but there is one rule.",
+      "People must make their soup from fruit and vegetables that grow in the area.",
+      "The winner does not get money.",
+      "The winner gets a tall white hat, like the hat of a real cook."
+     ],
+     [
+      "Last year, forty people made soup for the competition.",
+      "Visitors paid five dollars and tasted as many soups as they wanted.",
+      "Then every visitor voted for the best soup.",
+      "The town gave all the money to the local hospital.",
+      "The hospital used it to buy new beds for children."
+     ],
+     [
+      "The winner last year was Omar Haddad, a fifteen-year-old boy.",
+      "He made pumpkin soup with apples.",
+      "“My grandmother taught me how to make it,” he says.",
+      "“It is a sweet soup, so I was sure that nobody would like it.",
+      "I was very surprised when I heard my name!”"
+     ],
+     [
+      "After the competition, a restaurant in Darby added Omar’s soup to its menu.",
+      "Now Omar works there on Friday afternoons and helps in the kitchen.",
+      "He wants to be a cook one day.",
+      "But he will not take part in the competition this year.",
+      "“I want to give other people a chance,” he explains."
+     ]
+    ],
+    "gloss": [
+     [
+      "competition",
+      "תחרות"
+     ],
+     [
+      "take part",
+      "להשתתף"
+     ],
+     [
+      "rule",
+      "כלל"
+     ],
+     [
+      "area",
+      "אזור"
+     ],
+     [
+      "tasted",
+      "טעמו"
+     ],
+     [
+      "voted",
+      "הצביעו"
+     ],
+     [
+      "local",
+      "מקומי"
+     ],
+     [
+      "pumpkin",
+      "דלעת"
+     ],
+     [
+      "surprised",
+      "מופתע"
+     ],
+     [
+      "added",
+      "הוסיפה"
+     ],
+     [
+      "chance",
+      "הזדמנות"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "open",
+      "p": 7,
+      "w": 1,
+      "q": "When does the town have the soup competition?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "Every November.",
+      "ok": [
+       [
+        [
+         "november"
+        ]
+       ]
+      ],
+      "ev": [
+       0
+      ],
+      "why": "When שואל מתי. מחפשים מילה של זמן.",
+      "he": "מתי יש בעיירה תחרות מרקים?"
+     },
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 1,
+      "q": "What is the rule of the competition?",
+      "o": [
+       "People must use fruit and vegetables from the area.",
+       "People must pay five dollars.",
+       "People must be good cooks."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "P",
+       "T"
+      ],
+      "ev": [
+       2
+      ],
+      "why": "המשפט אחרי one rule מסביר מה הכלל. על חמישה דולרים כתוב בפסקה II.",
+      "he": "מה הכלל של התחרות?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 1,
+      "q": "What does the winner get?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "A (tall white) hat.",
+      "ok": [
+       [
+        [
+         "hat"
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "יש שני משפטים על the winner. באחד כתוב מה הוא לא מקבל, ובשני מה הוא מקבל.",
+      "he": "מה מקבל המנצח?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 2,
+      "q": "Who got the money from the competition?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "The (local) hospital.",
+      "ok": [
+       [
+        [
+         "hospital"
+        ]
+       ]
+      ],
+      "ev": [
+       3
+      ],
+      "why": "gave to: העיר נתנה, בית החולים קיבל.",
+      "he": "מי קיבל את הכסף מהתחרות?"
+     },
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 3,
+      "q": "What do we learn about Omar’s soup?",
+      "o": [
+       "His grandmother sold it.",
+       "Nobody liked it.",
+       "It had fruit in it."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "T",
+       "O",
+       ""
+      ],
+      "ev": [
+       1
+      ],
+      "why": "apples הם פירות: fruit. Omar חשב שאף אחד לא יאהב את המרק, אבל הוא ניצח.",
+      "he": "מה לומדים על המרק של Omar?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 3,
+      "q": "Why was Omar surprised when he heard his name?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because he was sure that"
+      ],
+      "ans": "nobody would like his soup.",
+      "ok": [
+       [
+        [
+         "nobody|no|not|wouldn't|didn't|don't"
+        ],
+        [
+         "like|love|want"
+        ]
+       ]
+      ],
+      "ev": [
+       3
+      ],
+      "why": "ההתחלה was sure that מופיעה גם בטקסט. ממשיכים משם.",
+      "he": "למה Omar הופתע כששמע את השם שלו?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 4,
+      "q": "Why will Omar not take part in the competition this year?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because he wants to"
+      ],
+      "ans": "give other people a chance.",
+      "ok": [
+       [
+        [
+         "chance|others|other"
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "המשפט האחרון בפסקה מסביר (explains) למה.",
+      "he": "למה Omar לא ישתתף בתחרות השנה?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "paper": "A",
+  "n": 4,
+  "parts": [
+   {
+    "title": "Plates You Can Eat",
+    "paras": [
+     [
+      "Most people throw away paper plates after a picnic.",
+      "But a small company in Greece makes a different kind of plate.",
+      "After you finish your food, you can eat the plate too!",
+      "The company makes the plates from wheat, and they taste like bread.",
+      "They come in three sizes and two colors."
+     ],
+     [
+      "Nikos Pappas started the company four years ago.",
+      "Before that, he worked at a restaurant on the beach.",
+      "Every evening, he saw plastic plates and cups on the sand.",
+      "Birds and fish tried to eat the plastic, and some of them died.",
+      "Nikos wanted to find a way to stop this."
+     ],
+     [
+      "It was not easy to make a good plate.",
+      "The first plates broke when people put hot food on them.",
+      "Nikos tried again and again for a year.",
+      "Now his plates are strong, and they can hold hot soup for thirty minutes.",
+      "If you are not hungry, you can give the plate to a dog or put it in the garden.",
+      "After a month, nothing is left of it."
+     ],
+     [
+      "Today, many schools and restaurants buy the plates.",
+      "But they cost more than plastic plates, so some people do not want to use them.",
+      "Nikos hopes that the price will go down soon.",
+      "He also has a new plan.",
+      "“We are trying to make cups,” he says.",
+      "“Children always ask me for a chocolate cup.",
+      "Maybe next year!”"
+     ]
+    ],
+    "gloss": [
+     [
+      "throw away",
+      "זורקים לפח"
+     ],
+     [
+      "company",
+      "חברה (עסק)"
+     ],
+     [
+      "wheat",
+      "חיטה"
+     ],
+     [
+      "sizes",
+      "גדלים"
+     ],
+     [
+      "sand",
+      "חול"
+     ],
+     [
+      "died",
+      "מתו"
+     ],
+     [
+      "broke",
+      "נשברו"
+     ],
+     [
+      "hold",
+      "להחזיק"
+     ],
+     [
+      "nothing is left",
+      "לא נשאר כלום"
+     ],
+     [
+      "cost",
+      "עולים (כסף)"
+     ],
+     [
+      "price",
+      "מחיר"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 1,
+      "q": "What is special about the plates?",
+      "o": [
+       "You can use them many times.",
+       "They are made from paper.",
+       "You can eat them."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "N",
+       "T",
+       ""
+      ],
+      "ev": [
+       2
+      ],
+      "why": "הפסקה אומרת שזו צלחת אחרת (different): אפשר לאכול אותה.",
+      "he": "מה מיוחד בצלחות?"
+     },
+     {
+      "t": "open",
+      "p": 6,
+      "w": 1,
+      "q": "What do the plates taste like?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "They taste like"
+      ],
+      "ans": "bread.",
+      "ok": [
+       [
+        [
+         "bread"
+        ]
+       ]
+      ],
+      "ev": [
+       3
+      ],
+      "why": "ההתחלה מופיעה בטקסט מילה במילה.",
+      "he": "איזה טעם יש לצלחות?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 2,
+      "q": "Where did Nikos work before he started the company?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "At a restaurant (on the beach).",
+      "ok": [
+       [
+        [
+         "restaurant|beach"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "Before that פירושו לפני שהקים את החברה.",
+      "he": "איפה Nikos עבד לפני שהקים את החברה?"
+     },
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 2,
+      "q": "Why did Nikos start the company?",
+      "o": [
+       "He wanted to open a restaurant.",
+       "He saw that plastic was bad for animals.",
+       "He liked to eat on the beach."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "T",
+       "",
+       "T"
+      ],
+      "ev": [
+       3
+      ],
+      "why": "הוא ראה שבעלי חיים מתים מהפלסטיק ורצה לעצור את זה.",
+      "he": "למה Nikos הקים את החברה?"
+     },
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 3,
+      "q": "What was the problem with the first plates?",
+      "o": [
+       "They broke when the food was hot.",
+       "They cost too much money.",
+       "They did not taste good."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "P",
+       "N"
+      ],
+      "ev": [
+       1
+      ],
+      "why": "המחיר מופיע רק בפסקה IV. כאן הבעיה היא broke.",
+      "he": "מה הייתה הבעיה עם הצלחות הראשונות?"
+     },
+     {
+      "t": "open2",
+      "p": 12,
+      "w": 3,
+      "q": "What can you do with the plate if you are not hungry?",
+      "ins": "GIVE TWO ANSWERS.",
+      "leads": [
+       "You can",
+       "You can"
+      ],
+      "ans": [
+       "give it to a dog.",
+       "put it in the garden."
+      ],
+      "ok": [
+       [
+        [
+         [
+          "dog|dogs"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          "garden"
+         ]
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "המילה or מחברת בין שתי האפשרויות.",
+      "he": "מה אפשר לעשות עם הצלחת אם לא רעבים?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 4,
+      "q": "Why do some people not want to use the plates?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because they cost"
+      ],
+      "ans": "more than plastic plates.",
+      "ok": [
+       [
+        [
+         "more|much|lot"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "המילה so מחברת בין הסיבה (המחיר) לתוצאה.",
+      "he": "למה יש אנשים שלא רוצים להשתמש בצלחות?"
+     }
+    ]
+   },
+   {
+    "title": "The House of Clocks",
+    "paras": [
+     [
+      "Tick, tock!",
+      "This is the first thing you hear when you walk into Walter Green’s house in Scotland.",
+      "Walter has 600 clocks, and they are in every room.",
+      "There is even one in the shower.",
+      "Five years ago, he opened his house to visitors.",
+      "Now it is a small museum."
+     ],
+     [
+      "Walter got his first clock when he was nine years old.",
+      "He found it in the street near his school, but it did not work.",
+      "Walter took it home and showed it to his father.",
+      "They fixed the clock together in one weekend.",
+      "“I was so happy that I started to look for more old clocks,” says Walter."
+     ],
+     [
+      "It is hard work to take care of 600 clocks.",
+      "Walter cleans ten clocks every morning.",
+      "Twice a year, he has to change the time on all of them.",
+      "It takes him two days!",
+      "His wife, Rose, does not help him.",
+      "“I love Walter,” she laughs, “but I need quiet at night, so I sleep with earplugs.”"
+     ],
+     [
+      "Visitors do not have to buy a ticket, but they must do one thing.",
+      "Before they leave, they write a story about a clock from their own home.",
+      "They write it in a big green book.",
+      "Walter reads the stories in the evening.",
+      "“Some are funny, and some are sad,” he says.",
+      "“But I remember all of them.”"
+     ]
+    ],
+    "gloss": [
+     [
+      "visitors",
+      "מבקרים"
+     ],
+     [
+      "museum",
+      "מוזאון"
+     ],
+     [
+      "fixed",
+      "תיקנו"
+     ],
+     [
+      "together",
+      "ביחד"
+     ],
+     [
+      "take care of",
+      "לטפל ב..."
+     ],
+     [
+      "Twice",
+      "פעמיים"
+     ],
+     [
+      "quiet",
+      "שקט"
+     ],
+     [
+      "earplugs",
+      "אטמי אוזניים"
+     ],
+     [
+      "ticket",
+      "כרטיס"
+     ],
+     [
+      "their own",
+      "שלהם"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 1,
+      "q": "What do we learn about Walter’s house from paragraph I?",
+      "o": [
+       "When he bought it.",
+       "People can visit it.",
+       "There are clocks only in one room."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "N",
+       "",
+       "O"
+      ],
+      "ev": [
+       4
+      ],
+      "why": "opened his house to visitors פירושו שאנשים יכולים לבקר בו.",
+      "he": "מה לומדים על הבית של Walter מפסקה I?"
+     },
+     {
+      "t": "open",
+      "p": 6,
+      "w": 2,
+      "q": "How old was Walter when he got his first clock?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "Nine (years old).",
+      "ok": [
+       [
+        [
+         "nine|9"
+        ]
+       ]
+      ],
+      "ev": [
+       0
+      ],
+      "why": "How old שואל על גיל. מחפשים מספר.",
+      "he": "בן כמה היה Walter כשקיבל את השעון הראשון שלו?"
+     },
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 2,
+      "q": "What do we learn about Walter’s first clock?",
+      "o": [
+       "His father gave it to him.",
+       "He bought it near his school.",
+       "It did not work when he found it."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "T",
+       "O",
+       ""
+      ],
+      "ev": [
+       1
+      ],
+      "why": "הוא מצא (found) את השעון ברחוב. הוא לא קנה אותו ולא קיבל אותו מאבא.",
+      "he": "מה לומדים על השעון הראשון של Walter?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 2,
+      "q": "Who helped Walter fix the clock?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "His father.",
+      "ok": [
+       [
+        [
+         "father|dad"
+        ]
+       ]
+      ],
+      "ev": [
+       2,
+       3
+      ],
+      "why": "They הם Walter ואבא שלו. קוראים גם את המשפט הקודם.",
+      "he": "מי עזר ל־Walter לתקן את השעון?"
+     },
+     {
+      "t": "open",
+      "p": 6,
+      "w": 3,
+      "q": "How many clocks does Walter clean every morning?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "Ten.",
+      "ok": [
+       [
+        [
+         "ten|10"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "יש בפסקה כמה מספרים. לוקחים את המספר שליד cleans ו־every morning.",
+      "he": "כמה שעונים Walter מנקה בכל בוקר?"
+     },
+     {
+      "t": "mc",
+      "p": 7,
+      "w": 3,
+      "q": "Why does Rose sleep with earplugs?",
+      "o": [
+       "She needs quiet at night.",
+       "She works at night.",
+       "Walter asked her to do it."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "T",
+       "N"
+      ],
+      "ev": [
+       5
+      ],
+      "why": "המילה so מראה את הסיבה: היא צריכה שקט בלילה.",
+      "he": "למה Rose ישנה עם אטמי אוזניים?"
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 4,
+      "q": "What must visitors do before they leave?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "They must write"
+      ],
+      "ans": "a story about a clock (from their home).",
+      "ok": [
+       [
+        [
+         "story|stories"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "מחפשים את Before they leave. התשובה באותו משפט.",
+      "he": "מה המבקרים חייבים לעשות לפני שהם הולכים?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "paper": "C",
+  "n": 3,
+  "parts": [
+   {
+    "title": "Do We Think Better When We Walk?",
+    "paras": [
+     [
+      "Dana Levin, a high school student from Haifa, has a strange habit.",
+      "When she has to write a story for school, she does not sit at her desk.",
+      "Instead, she puts on her shoes and goes for a walk.",
+      "“When I walk, the ideas just come to me,” she says.",
+      "“When I sit in front of an empty page, I can’t think of anything.”",
+      "Her brother laughs at her.",
+      "He believes that she simply doesn’t like doing homework."
+     ],
+     [
+      "Is Dana right?",
+      "Researchers at Milford College wanted to find out if walking really helps people think of new ideas.",
+      "They divided 100 students into two groups.",
+      "One group walked for fifteen minutes, and the other group sat in a quiet room.",
+      "Then the students saw simple objects, such as a brick or a shoe.",
+      "They had to think of as many ways as possible to use each object.",
+      "The students who walked had almost twice as many ideas as the students who sat."
+     ],
+     [
+      "In the second experiment, the students got a different kind of task.",
+      "This time, they had to solve math problems, and each problem had only one correct answer.",
+      "The result was a surprise.",
+      "Students who sat in the quiet room did better than those who walked.",
+      "“Walking helps your mind move freely from one idea to another,” explains Dr. Paul Reyes, who led the research.",
+      "“But when you need to find one correct answer, you have to concentrate, and then it is better to sit.”"
+     ],
+     [
+      "The researchers also wanted to know if it is important where people walk.",
+      "So they asked some students to walk outside in a park and others to walk on a machine in front of a white wall.",
+      "Both groups had the same number of good ideas.",
+      "“You don’t need a beautiful view,” says Reyes.",
+      "“You can walk around your living room.”",
+      "Some teachers have already started to use this advice.",
+      "Before a writing lesson, they take their classes for a short walk around the school."
+     ]
+    ],
+    "gloss": [
+     [
+      "strange habit",
+      "הרגל מוזר"
+     ],
+     [
+      "Instead",
+      "במקום זה"
+     ],
+     [
+      "Researchers",
+      "חוקרים"
+     ],
+     [
+      "divided",
+      "חילקו"
+     ],
+     [
+      "objects",
+      "חפצים"
+     ],
+     [
+      "brick",
+      "לבנה (לבנייה)"
+     ],
+     [
+      "twice as many",
+      "פי שניים"
+     ],
+     [
+      "experiment",
+      "ניסוי"
+     ],
+     [
+      "solve",
+      "לפתור"
+     ],
+     [
+      "mind",
+      "מוח, מחשבה"
+     ],
+     [
+      "concentrate",
+      "להתרכז"
+     ],
+     [
+      "view",
+      "נוף"
+     ],
+     [
+      "advice",
+      "עצה"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 1,
+      "q": "What do we learn about Dana from paragraph I?",
+      "o": [
+       "Which stories she likes to read.",
+       "Why she is angry with her brother.",
+       "What helps her think of ideas.",
+       "When she does her homework."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "T",
+       "N",
+       "",
+       "N"
+      ],
+      "ev": [
+       3
+      ],
+      "why": "היא אומרת שהרעיונות באים כשהיא הולכת. בשאר התשובות יש דברים שלא כתובים בפסקה.",
+      "he": "מה לומדים על Dana מפסקה I?"
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 2,
+      "q": "What did the researchers want to find out?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "They wanted to find out if walking"
+      ],
+      "ans": "helps people think of new ideas.",
+      "ok": [
+       [
+        [
+         "idea|ideas|think"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "ההתחלה wanted to find out if walking מופיעה בטקסט. ממשיכים משם.",
+      "he": "מה החוקרים רצו לגלות?"
+     },
+     {
+      "t": "two",
+      "p": 16,
+      "w": 2,
+      "q": "What do we learn about the first experiment from paragraph II? Tick TWO correct answers.",
+      "o": [
+       "Where the students walked.",
+       "How long one group walked.",
+       "How the researchers chose the students.",
+       "Which object the students liked best.",
+       "Which group had more ideas.",
+       "Why some students did not finish."
+      ],
+      "a": [
+       1,
+       4
+      ],
+      "tr": [
+       "P",
+       "",
+       "N",
+       "T",
+       "",
+       "N"
+      ],
+      "ev": [
+       3,
+       6
+      ],
+      "why": "fifteen minutes עונה על How long. twice as many ideas אומר לאיזו קבוצה היו יותר רעיונות. איפה הלכו כתוב רק בפסקה IV, ועל ניסוי אחר.",
+      "he": "מה לומדים על הניסוי הראשון מפסקה II? סמנו שתי תשובות."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 3,
+      "q": "What did the students have to do in the second experiment?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "They had to"
+      ],
+      "ans": "solve math problems.",
+      "ok": [
+       [
+        [
+         "math|maths|problem|problems"
+        ]
+       ],
+       [
+        [
+         "correct"
+        ],
+        [
+         "answer|answers"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "had to מופיע גם בטקסט. אחריו כתוב מה עשו.",
+      "he": "מה התלמידים היו צריכים לעשות בניסוי השני?"
+     },
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 3,
+      "q": "According to Dr. Reyes, when is it better to sit?",
+      "o": [
+       "When we need to find one correct answer.",
+       "When we want to have many new ideas.",
+       "When we feel tired after a walk.",
+       "When we want our mind to move freely."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "O",
+       "N",
+       "O"
+      ],
+      "ev": [
+       5
+      ],
+      "why": "המילה But מפרידה: ללכת טוב לרעיונות, לשבת טוב לתשובה אחת נכונה.",
+      "he": "לפי Dr. Reyes, מתי עדיף לשבת?"
+     },
+     {
+      "t": "open2",
+      "p": 14,
+      "w": 4,
+      "q": "Where did the students walk in the experiment in paragraph IV?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "Some students walked",
+       "Other students walked"
+      ],
+      "ans": [
+       "outside in a park.",
+       "on a machine (in front of a white wall)."
+      ],
+      "ok": [
+       [
+        [
+         [
+          "park|outside"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          "machine|wall"
+         ]
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "some ו־others מראים שיש שתי קבוצות ושני מקומות.",
+      "he": "איפה התלמידים הלכו בניסוי שבפסקה IV?"
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 4,
+      "q": "What was the result of the experiment in paragraph IV?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "Both groups had"
+      ],
+      "ans": "the same number of good ideas.",
+      "ok": [
+       [
+        [
+         "same|equal"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "Both groups had מופיע בטקסט מילה במילה.",
+      "he": "מה הייתה התוצאה של הניסוי שבפסקה IV?"
+     }
+    ]
+   }
+  ],
+  "writing": {
+   "min": 70,
+   "max": 90,
+   "pts": 30,
+   "topic": "Should all high school pupils do volunteer work? Give reasons to explain your opinion.",
+   "yes": [
+    "They help people who need it.",
+    "They learn to be responsible.",
+    "They meet new people."
+   ],
+   "no": [
+    "Pupils have a lot of homework and tests.",
+    "Some pupils have to work after school.",
+    "People should choose to help."
+   ],
+   "model": "In my opinion, all high school pupils should do volunteer work. First of all, they can help people who really need it. For example, my friend visits an old woman every week, and they play cards together. In addition, pupils learn to be responsible because somebody is waiting for them. However, some people say that pupils have too many tests. This is true, but one or two hours a week is not a lot. In conclusion, volunteer work is good for everyone."
+  }
+ },
+ {
+  "id": "c4",
+  "paper": "C",
+  "n": 4,
+  "parts": [
+   {
+    "title": "The River That Came Back",
+    "paras": [
+     [
+      "Thirty years ago, nobody in the town of Hollin wanted to live near the river.",
+      "The water was brown and smelled terrible, and there were no fish in it.",
+      "Two factories put their dirty water into the river every day, and people threw old tires and broken furniture into it.",
+      "“My mother told us never to touch the water,” remembers Nora Quinn, who grew up there.",
+      "“In the summer, we kept our windows closed because of the smell.”"
+     ],
+     [
+      "The change began with a school project.",
+      "A biology teacher asked his pupils to test the water in the river.",
+      "The results were so bad that the pupils wrote a letter to the local newspaper.",
+      "A week later, hundreds of people came to a meeting and demanded new rules for the factories.",
+      "At first, the factory owners refused to change anything because it was too expensive.",
+      "But after two years, a new law forced them to clean their water."
+     ],
+     [
+      "The people of Hollin did not wait for the factories.",
+      "Every Saturday, groups of volunteers went to the river and took out the garbage.",
+      "In the first year alone, they found 400 tires, 60 bicycles and even a piano.",
+      "They also planted trees on both sides of the river.",
+      "The trees hold the earth, so it doesn’t fall into the water when it rains.",
+      "Slowly, the water became clear."
+     ],
+     [
+      "The first fish returned in 2006, and after them came birds and turtles.",
+      "Today, families have picnics near the river, and children swim in it in the summer.",
+      "Nora Quinn now lives in a house with a view of the river.",
+      "Twice a year, she helps groups of pupils test the water.",
+      "“I want them to know that this river was almost dead,” she says.",
+      "“And I want them to remember who saved it: pupils like them.”"
+     ]
+    ],
+    "gloss": [
+     [
+      "smelled terrible",
+      "הסריחו"
+     ],
+     [
+      "factories",
+      "מפעלים"
+     ],
+     [
+      "tires",
+      "צמיגים"
+     ],
+     [
+      "furniture",
+      "רהיטים"
+     ],
+     [
+      "grew up",
+      "גדלה"
+     ],
+     [
+      "demanded",
+      "דרשו"
+     ],
+     [
+      "owners",
+      "בעלים"
+     ],
+     [
+      "refused",
+      "סירבו"
+     ],
+     [
+      "law",
+      "חוק"
+     ],
+     [
+      "forced",
+      "הכריח"
+     ],
+     [
+      "volunteers",
+      "מתנדבים"
+     ],
+     [
+      "garbage",
+      "זבל"
+     ],
+     [
+      "clear",
+      "צלולים"
+     ],
+     [
+      "turtles",
+      "צבים"
+     ],
+     [
+      "saved",
+      "הציל"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 1,
+      "q": "What do we learn about the river from paragraph I?",
+      "o": [
+       "How people cleaned it.",
+       "Why it was so dirty.",
+       "How it got its name.",
+       "What fish lived in it."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "P",
+       "",
+       "N",
+       "O"
+      ],
+      "ev": [
+       2
+      ],
+      "why": "המפעלים והאנשים לכלכו את הנהר. דגים לא היו בו בכלל, והניקוי מתחיל רק בפסקאות הבאות.",
+      "he": "מה לומדים על הנהר מפסקה I?"
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 1,
+      "q": "What did Nora Quinn’s mother tell her children?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Never to"
+      ],
+      "ans": "touch the water.",
+      "ok": [
+       [
+        [
+         "touch"
+        ]
+       ]
+      ],
+      "ev": [
+       3
+      ],
+      "why": "never to מופיע גם בטקסט. ממשיכים משם.",
+      "he": "מה אמרה אימא של Nora Quinn לילדים שלה?"
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 2,
+      "q": "What did the pupils do after they saw the results of the test?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "They"
+      ],
+      "ans": "wrote a letter to the (local) newspaper.",
+      "ok": [
+       [
+        [
+         "letter|newspaper"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "so bad that מחבר בין התוצאות לבין מה שהתלמידים עשו.",
+      "he": "מה עשו התלמידים אחרי שראו את תוצאות הבדיקה?"
+     },
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 2,
+      "q": "Why did the factory owners refuse to change anything?",
+      "o": [
+       "They thought the water was clean.",
+       "They did not read the newspaper.",
+       "A new law did not allow it.",
+       "It cost too much money."
+      ],
+      "a": [
+       3
+      ],
+      "tr": [
+       "N",
+       "T",
+       "O",
+       ""
+      ],
+      "ev": [
+       4
+      ],
+      "why": "too expensive פירושו שזה עלה יותר מדי כסף. החוק דווקא הכריח אותם לשנות.",
+      "he": "למה בעלי המפעלים סירבו לשנות משהו?"
+     },
+     {
+      "t": "two",
+      "p": 16,
+      "w": 3,
+      "q": "What do we learn about the volunteers from paragraph III? Tick TWO correct answers.",
+      "o": [
+       "They worked at the river every week.",
+       "They got money for their work.",
+       "They sold the bicycles that they found.",
+       "They planted trees near the river.",
+       "They began after the factories stopped.",
+       "They played the piano for visitors."
+      ],
+      "a": [
+       0,
+       3
+      ],
+      "tr": [
+       "",
+       "N",
+       "T",
+       "",
+       "O",
+       "T"
+      ],
+      "ev": [
+       1,
+       3
+      ],
+      "why": "Every Saturday = every week. המתנדבים לא חיכו למפעלים (did not wait).",
+      "he": "מה לומדים על המתנדבים מפסקה III? סמנו שתי תשובות."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 4,
+      "q": "When did fish come back to the river?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "In 2006.",
+      "ok": [
+       [
+        [
+         "2006"
+        ]
+       ]
+      ],
+      "ev": [
+       0
+      ],
+      "why": "returned = came back. מחפשים שנה.",
+      "he": "מתי חזרו דגים לנהר?"
+     },
+     {
+      "t": "open2",
+      "p": 14,
+      "w": 4,
+      "q": "What do people do at the river today?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "Families",
+       "Children"
+      ],
+      "ans": [
+       "have picnics (near the river).",
+       "swim (in the summer)."
+      ],
+      "ok": [
+       [
+        [
+         [
+          "picnic|picnics"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          "swim|swimming|swims"
+         ]
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "המילה Today מראה את המשפט. יש בו משפחות וגם ילדים.",
+      "he": "מה אנשים עושים היום ליד הנהר?"
+     }
+    ]
+   }
+  ],
+  "writing": {
+   "min": 70,
+   "max": 90,
+   "pts": 30,
+   "topic": "What is the best way to spend a vacation? Give reasons to explain your opinion.",
+   "yes": [
+    "You can see new places.",
+    "You spend time with friends.",
+    "Being outside is healthy."
+   ],
+   "no": [
+    "You can rest and sleep.",
+    "It does not cost money.",
+    "You have time for hobbies."
+   ],
+   "sides": [
+    "Reasons to travel",
+    "Reasons to stay at home"
+   ],
+   "model": "In my opinion, the best way to spend a vacation is to go camping with friends. First of all, we are outside all day, and this is healthy. For example, last summer we walked near the Jordan River and swam in cold water. In addition, camping does not cost a lot of money because we sleep in a tent. However, some people say that it is not comfortable. This is true, but we laugh about it later. In conclusion, a simple vacation can be the best one."
+  }
+ },
+ {
+  "id": "e3",
+  "paper": "E",
+  "n": 3,
+  "parts": [
+   {
+    "title": "Cooling the City",
+    "paras": [
+     [
+      "On a hot afternoon last July, the thermometer outside Rosa Mendes’s apartment showed 41 degrees.",
+      "In a village only twenty kilometers away, it was six degrees cooler.",
+      "This difference is not unusual.",
+      "Cities are often much hotter than the countryside around them, especially at night, and the number of extremely hot days is rising.",
+      "For elderly people like Mendes, who lives on the top floor, the heat is not only unpleasant.",
+      "It can be dangerous."
+     ],
+     [
+      "Why do cities become so hot?",
+      "One reason is the materials they are built from.",
+      "Roads, walls and dark roofs absorb the heat of the sun during the day and release it slowly after dark.",
+      "“A city is like a stone oven,” says engineer David Okoro.",
+      "“Even when the fire is out, it stays hot for hours.”",
+      "Air conditioners make the situation worse.",
+      "They cool our homes, but they push hot air out into the street.",
+      "So the more we use them, the hotter the city becomes."
+     ],
+     [
+      "In Mendes’s city, the local government decided to try a simple solution: white paint.",
+      "Since light colors reflect sunlight instead of absorbing it, workers painted the roofs of 300 buildings white.",
+      "Okoro’s team measured the temperature before and after the work.",
+      "The apartments directly under the white roofs were up to four degrees cooler than before.",
+      "“I can finally sleep at night,” says Mendes.",
+      "The paint is cheap, but it has a disadvantage: it gets dirty and must be renewed every few years."
+     ],
+     [
+      "Trees are another way to achieve the same goal.",
+      "A street with large trees can be several degrees cooler than a street without them, because the leaves provide shade.",
+      "However, planting trees in a crowded city is complicated.",
+      "There are pipes and cables under the ground, and a young tree needs about fifteen years to grow big enough to give real shade.",
+      "“People want results by next summer,” says Okoro.",
+      "“With trees, we are really working for our children.”"
+     ],
+     [
+      "Experts agree that no single method is enough.",
+      "They recommend combining white roofs, trees and better public transportation.",
+      "They also advise cities to begin with the neighborhoods that suffer most.",
+      "These are often poor areas, where there are few parks and many people cannot afford air conditioning.",
+      "Mendes has her own advice for the mayor.",
+      "“Take a walk with me in August,” she says.",
+      "“After ten minutes in my street, you will want to plant a tree.”"
+     ]
+    ],
+    "gloss": [
+     [
+      "absorb",
+      "סופגים"
+     ],
+     [
+      "release",
+      "משחררים"
+     ],
+     [
+      "reflect",
+      "מחזירים (אור)"
+     ],
+     [
+      "renewed",
+      "לחדש"
+     ],
+     [
+      "shade",
+      "צל"
+     ],
+     [
+      "cables",
+      "כבלים"
+     ],
+     [
+      "afford",
+      "להרשות לעצמם"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 1,
+      "q": "What does paragraph I describe?",
+      "o": [
+       "Why elderly people move to villages.",
+       "How hot cities are compared to the areas around them.",
+       "How people can protect themselves from the heat.",
+       "Why Rosa Mendes chose to live on the top floor."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "N",
+       "",
+       "N",
+       "T"
+      ],
+      "ev": [
+       3
+      ],
+      "why": "הפסקה משווה בין העיר לכפר ליד: 41 מעלות לעומת שש מעלות פחות."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 2,
+      "q": "What do walls and dark roofs do after dark?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "They"
+      ],
+      "ans": "release the heat (slowly).",
+      "ok": [
+       [
+        [
+         "release|releases|releasing"
+        ]
+       ],
+       [
+        [
+         "hot"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "במשפט יש יום ולילה. לוקחים רק את החלק של after dark. המילה it היא החום."
+     },
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 2,
+      "q": "What do we learn about air conditioners from paragraph II?",
+      "o": [
+       "They make the streets hotter.",
+       "They do not cool homes well.",
+       "They are too expensive to use.",
+       "They stay hot for hours."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "O",
+       "P",
+       "T"
+      ],
+      "ev": [
+       6
+      ],
+      "why": "הם מקררים את הבית, אבל פולטים אוויר חם לרחוב. המחיר נזכר רק בפסקה V."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 3,
+      "q": "Why did the workers paint the roofs white?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because light colors"
+      ],
+      "ans": "reflect sunlight (instead of absorbing it).",
+      "ok": [
+       [
+        [
+         "reflect|reflects|reflecting"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "Since פירושו כאן כמו because, והוא מתחיל את הסיבה."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 3,
+      "q": "Give ONE disadvantage of the white paint.",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "It"
+      ],
+      "ans": "gets dirty. / must be renewed every few years.",
+      "ok": [
+       [
+        [
+         "dirty"
+        ]
+       ],
+       [
+        [
+         "renewed|renew|again|replaced|repainted"
+        ]
+       ]
+      ],
+      "ev": [
+       5
+      ],
+      "why": "אחרי המילה disadvantage באות נקודתיים, ואז התשובה. מספיק לכתוב חלק אחד."
+     },
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 4,
+      "q": "In paragraph IV, the writer refers to “the same goal.” What is that goal?",
+      "o": [
+       "To plant more trees.",
+       "To repair pipes and cables.",
+       "To save money.",
+       "To make the city cooler."
+      ],
+      "a": [
+       3
+      ],
+      "tr": [
+       "T",
+       "T",
+       "N",
+       ""
+      ],
+      "ev": [
+       0,
+       1
+      ],
+      "why": "another way פירושו עוד דרך, כמו הצבע הלבן בפסקה הקודמת. שתי הדרכים מקררות את העיר."
+     },
+     {
+      "t": "open2",
+      "p": 14,
+      "w": 4,
+      "q": "Why is it complicated to plant trees in a city? Give TWO answers.",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "There are",
+       "A young tree needs"
+      ],
+      "ans": [
+       "pipes and cables under the ground.",
+       "about fifteen years to grow (big enough)."
+      ],
+      "ok": [
+       [
+        [
+         [
+          "pipe|pipes|cable|cables"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          "fifteen|15|years|time"
+         ]
+        ]
+       ]
+      ],
+      "ev": [
+       3
+      ],
+      "why": "אחרי המילה complicated בא משפט עם שתי סיבות, והמילה and ביניהן."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 5,
+      "q": "Where should cities begin, according to the experts?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "In the neighborhoods that"
+      ],
+      "ans": "suffer most.",
+      "ok": [
+       [
+        [
+         "suffer|suffers|suffering|hottest|poor"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "begin ו־neighborhoods מופיעים באותו משפט. ממשיכים אותו."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "to obey",
+     "to rush",
+     "to recover",
+     "to decorate",
+     "to accompany",
+     "to lack"
+    ],
+    "defs": [
+     [
+      "to do what a rule or a person tells you to do",
+      1
+     ],
+     [
+      "to become healthy again after an illness",
+      3
+     ],
+     [
+      "to go somewhere together with another person",
+      5
+     ]
+    ],
+    "he": [
+     "לציית",
+     "למהר",
+     "להחלים",
+     "לקשט",
+     "ללוות",
+     "להיות חסר"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "ceremony",
+     "stranger",
+     "colleague",
+     "receipt",
+     "destination",
+     "majority"
+    ],
+    "defs": [
+     [
+      "a paper that shows what you have paid for",
+      4
+     ],
+     [
+      "more than half of a group",
+      6
+     ],
+     [
+      "a person you have never met before",
+      2
+     ]
+    ],
+    "he": [
+     "טקס",
+     "אדם זר",
+     "עמית לעבודה",
+     "קבלה",
+     "יעד",
+     "רוב"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "ancient",
+     "raw",
+     "ambitious",
+     "illegal",
+     "external",
+     "various"
+    ],
+    "defs": [
+     [
+      "against the law",
+      4
+     ],
+     [
+      "thousands of years old",
+      1
+     ],
+     [
+      "having a strong wish to succeed",
+      3
+     ]
+    ],
+    "he": [
+     "עתיק",
+     "לא מבושל, גולמי",
+     "שאפתני",
+     "לא חוקי",
+     "חיצוני",
+     "שונים, מגוונים"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "barely",
+     "roughly",
+     "lately",
+     "gently",
+     "initially",
+     "widely"
+    ],
+    "defs": [
+     [
+      "about, but not exactly",
+      2
+     ],
+     [
+      "in a soft and careful way",
+      4
+     ],
+     [
+      "in the beginning",
+      5
+     ]
+    ],
+    "he": [
+     "בקושי",
+     "בערך",
+     "לאחרונה",
+     "בעדינות",
+     "בהתחלה",
+     "באופן נרחב"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "in advance",
+     "give up",
+     "keep in touch",
+     "hand in",
+     "quite a while",
+     "take away"
+    ],
+    "defs": [
+     [
+      "to continue to write or talk to a friend who is far away",
+      3
+     ],
+     [
+      "to give your work to a teacher",
+      4
+     ],
+     [
+      "before something happens",
+      1
+     ]
+    ],
+    "he": [
+     "מראש",
+     "לוותר",
+     "לשמור על קשר",
+     "להגיש",
+     "זמן רב למדי",
+     "לקחת, להסיר"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e4",
+  "paper": "E",
+  "n": 4,
+  "parts": [
+   {
+    "title": "I’ll Do It Tomorrow",
+    "paras": [
+     [
+      "It was eleven o’clock at night, and Jonah Weiss had not written a single word.",
+      "He had to hand in his history paper the next morning, although the teacher had given the class three weeks to prepare it.",
+      "“I cleaned my room, I baked a cake and I even washed my father’s car,” he recalls.",
+      "“I did everything except the paper.”",
+      "Jonah’s behavior has a name: procrastination.",
+      "It means putting off things that we have to do, even though we know that we will regret it later."
+     ],
+     [
+      "Many people believe that procrastinators are simply lazy, but psychologists disagree.",
+      "“Lazy people don’t care,” says Dr. Anita Shah.",
+      "“Procrastinators care very much.",
+      "That is exactly the problem.”",
+      "According to Shah, we usually put off tasks that make us feel worried, bored or unsure of ourselves.",
+      "When we do something else, the unpleasant feeling disappears.",
+      "But the relief does not last.",
+      "As the day of the test or the meeting gets closer, the stress returns, and it is stronger than before."
+     ],
+     [
+      "Shah’s research shows that the habit can be harmful.",
+      "In one study, she followed two hundred college students for an entire year.",
+      "At the beginning of each semester, those who put off their work were more relaxed than the others.",
+      "By the end, however, they had lower grades, slept badly and were ill more often.",
+      "Surprisingly, most of them had planned to start early.",
+      "“They had good intentions,” says Shah.",
+      "“What they didn’t have was a good method.”"
+     ],
+     [
+      "What can procrastinators do?",
+      "Shah recommends dividing a large task into very small parts.",
+      "“Don’t tell yourself to write a paper,” she says.",
+      "“Tell yourself to open the computer and write one bad sentence.”",
+      "Once people have begun, they usually find it easier to continue.",
+      "She also suggests leaving the phone in another room, since every message is an excuse to stop.",
+      "Finally, she advises people not to be angry with themselves, because anger only makes the task more unpleasant."
+     ],
+     [
+      "Not everyone considers procrastination a problem.",
+      "Some artists claim that their best ideas come to them when they are avoiding work.",
+      "Shah accepts that a break can be useful, but she points out that a real break has a beginning and an end.",
+      "As for Jonah, he finished his history paper at four in the morning and received a low grade.",
+      "For his next paper, he tried Shah’s method and finished it two days early.",
+      "“The strange thing is that it took less time than cleaning my room,” he says."
+     ]
+    ],
+    "gloss": [
+     [
+      "procrastination",
+      "דחיינות"
+     ],
+     [
+      "putting off",
+      "לדחות"
+     ],
+     [
+      "relief",
+      "הקלה"
+     ],
+     [
+      "intentions",
+      "כוונות"
+     ],
+     [
+      "method",
+      "שיטה"
+     ],
+     [
+      "excuse",
+      "תירוץ"
+     ],
+     [
+      "claim",
+      "טוענים"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 1,
+      "q": "Why did Jonah clean his room and bake a cake?",
+      "o": [
+       "His father asked him to help.",
+       "He had already finished his paper.",
+       "He did not want to work on his paper.",
+       "The teacher gave him more time."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "T",
+       "O",
+       "",
+       "O"
+      ],
+      "ev": [
+       3
+      ],
+      "why": "except פירושו חוץ מ. הוא עשה הכול כדי לא לכתוב את העבודה."
+     },
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 2,
+      "q": "What does Dr. Shah say about procrastinators?",
+      "o": [
+       "They are lazy.",
+       "Their tasks are important to them.",
+       "They enjoy stress.",
+       "They do not like other people."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "O",
+       "",
+       "N",
+       "N"
+      ],
+      "ev": [
+       2
+      ],
+      "why": "care very much: אכפת להם מאוד, כלומר המשימות חשובות להם. Shah אומרת שהם לא עצלנים."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 2,
+      "q": "According to Shah, what kind of tasks do we usually put off?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Tasks that make us feel"
+      ],
+      "ans": "worried, bored or unsure of ourselves.",
+      "ok": [
+       [
+        [
+         "worried|bored|unsure|bad|unpleasant"
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "ההתחלה מופיעה בטקסט מילה במילה. ממשיכים משם."
+     },
+     {
+      "t": "two",
+      "p": 14,
+      "w": 3,
+      "q": "What do we learn about the students who put off their work? Tick TWO correct answers.",
+      "o": [
+       "They were relaxed at the beginning of the semester.",
+       "They got higher grades than the others.",
+       "They had planned to start late.",
+       "They left college after a year.",
+       "They were ill more often than the others.",
+       "They used a good method."
+      ],
+      "a": [
+       0,
+       4
+      ],
+      "tr": [
+       "",
+       "O",
+       "O",
+       "T",
+       "",
+       "O"
+      ],
+      "ev": [
+       2,
+       3
+      ],
+      "why": "however מפריד בין ההתחלה (רגועים) לסוף (ציונים נמוכים, שינה רעה, יותר מחלות)."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 4,
+      "q": "What does Shah recommend doing with a large task?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "She recommends"
+      ],
+      "ans": "dividing it into (very) small parts.",
+      "ok": [
+       [
+        [
+         "divide|dividing|small|parts|smaller|start|starting|sentence"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "אחרי recommends הפועל מקבל ing, כמו בטקסט."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 4,
+      "q": "Why is it a good idea to leave the phone in another room?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because every message is"
+      ],
+      "ans": "an excuse to stop.",
+      "ok": [
+       [
+        [
+         "excuse|stop"
+        ]
+       ]
+      ],
+      "ev": [
+       5
+      ],
+      "why": "since פירושו כאן כמו because. ממשיכים את המשפט."
+     },
+     {
+      "t": "mc",
+      "p": 8,
+      "w": 5,
+      "q": "According to Shah, what is true about a real break?",
+      "o": [
+       "It is never useful.",
+       "It gives artists new ideas.",
+       "It should be early in the morning.",
+       "It does not continue forever."
+      ],
+      "a": [
+       3
+      ],
+      "tr": [
+       "O",
+       "T",
+       "T",
+       ""
+      ],
+      "ev": [
+       2
+      ],
+      "why": "a beginning and an end: להפסקה אמיתית יש סוף. על הרעיונות מדברים האמנים, לא Shah."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 5,
+      "q": "What happened when Jonah tried Shah’s method?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "He finished his paper"
+      ],
+      "ans": "two days early.",
+      "ok": [
+       [
+        [
+         "early|earlier|before|less|faster"
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "יש שתי עבודות בפסקה. מחפשים את זו שאחרי next paper."
+     }
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "to regret",
+     "to contact",
+     "to annoy",
+     "to cure",
+     "to intend",
+     "to perform"
+    ],
+    "defs": [
+     [
+      "to make a sick person healthy",
+      4
+     ],
+     [
+      "to feel sorry about something you have done",
+      1
+     ],
+     [
+      "to call or write to someone",
+      2
+     ]
+    ],
+    "he": [
+     "להתחרט",
+     "ליצור קשר",
+     "להרגיז",
+     "לרפא",
+     "להתכוון",
+     "להופיע, לבצע"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "fortune",
+     "leisure",
+     "remark",
+     "facility",
+     "range",
+     "conference"
+    ],
+    "defs": [
+     [
+      "something that a person says about a subject",
+      3
+     ],
+     [
+      "a very large sum of money",
+      1
+     ],
+     [
+      "a large meeting where people discuss a subject",
+      6
+     ]
+    ],
+    "he": [
+     "הון",
+     "פנאי",
+     "הערה",
+     "מתקן",
+     "טווח, מגוון",
+     "כנס"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "unemployed",
+     "unique",
+     "complex",
+     "conscious",
+     "opposite",
+     "adequate"
+    ],
+    "defs": [
+     [
+      "not having a job",
+      1
+     ],
+     [
+      "different from everything else in the world",
+      2
+     ],
+     [
+      "difficult to understand because it has many parts",
+      3
+     ]
+    ],
+    "he": [
+     "מובטל",
+     "ייחודי",
+     "מורכב",
+     "מודע, בהכרה",
+     "הפוך, מנוגד",
+     "מספיק, הולם"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "formerly",
+     "urgently",
+     "regularly",
+     "absolutely",
+     "potentially",
+     "generally"
+    ],
+    "defs": [
+     [
+      "without waiting, because it is very important",
+      2
+     ],
+     [
+      "in the past, but not now",
+      1
+     ],
+     [
+      "again and again, for example every week",
+      3
+     ]
+    ],
+    "he": [
+     "בעבר",
+     "בדחיפות",
+     "באופן קבוע",
+     "לגמרי",
+     "באופן פוטנציאלי",
+     "בדרך כלל"
+    ]
+   },
+   {
+    "t": "match",
+    "p": 6,
+    "items": [
+     "get used to",
+     "make up your mind",
+     "use up",
+     "hold up",
+     "set up",
+     "try on"
+    ],
+    "defs": [
+     [
+      "to choose what to do after thinking about it",
+      2
+     ],
+     [
+      "to make somebody late",
+      4
+     ],
+     [
+      "to put on clothes to see if they are the right size",
+      6
+     ]
+    ],
+    "he": [
+     "להתרגל ל",
+     "להחליט",
+     "לגמור (מלאי)",
+     "לעכב",
+     "להקים",
+     "למדוד (בגד)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g3",
+  "paper": "G",
+  "n": 3,
+  "parts": [
+   {
+    "title": "The Right to Switch Off",
+    "paras": [
+     [
+      "At half past eight in the evening, Clara Dubois was reading her son a bedtime story when her phone buzzed.",
+      "It was a message from her manager, and it ended with the word “urgent.”",
+      "“I answered it, of course,” says Dubois, who works for an advertising agency.",
+      "“When I looked up, my son had fallen asleep without hearing the end of the story.”",
+      "The matter, it turned out, could easily have waited until the morning."
+     ],
+     [
+      "Such moments have become part of everyday life.",
+      "Smartphones and laptops allow employees to work from almost anywhere, and many of them appreciate this freedom.",
+      "Parents, for example, can leave early to pick up their children and complete a report after dinner.",
+      "But the same technology has erased the line between working hours and private time.",
+      "Many employees check their work messages even on vacation, mostly because they are afraid of seeming less committed than their colleagues."
+     ],
+     [
+      "Health experts are concerned.",
+      "“The brain needs real breaks in order to recover,” says psychologist Dr. Martin Keller.",
+      "“It isn’t only the time spent answering a message that matters.",
+      "Merely expecting one keeps people tense.”",
+      "His research indicates that employees who are constantly available sleep less, make more mistakes and are more likely to leave their jobs.",
+      "Companies that demand immediate answers may therefore be harming themselves."
+     ],
+     [
+      "In response, several countries have introduced laws that give employees “the right to disconnect.”",
+      "The details vary.",
+      "In some places, large companies must reach an agreement with their workers about when messages may be sent.",
+      "In others, managers are simply forbidden to contact employees after working hours, except in an emergency.",
+      "Supporters hope that these laws will change not only behavior but also expectations, so that nobody will feel guilty about turning off a phone."
+     ],
+     [
+      "Critics, however, doubt that a single rule can suit everyone.",
+      "“Our clients live in different time zones,” says Henrik Dahl, the owner of a small software company.",
+      "“If nobody is allowed to answer them in the evening, they will find another company.”",
+      "Some employees object as well.",
+      "They prefer to take a long break in the afternoon and work at night, and they fear that strict laws would take away this flexibility.",
+      "Furthermore, such laws are difficult to enforce, because workers rarely complain about their own managers."
+     ],
+     [
+      "Dubois’s agency has found a compromise.",
+      "Employees may write messages whenever they like, but the computer system delivers those sent in the evening only at eight the next morning.",
+      "Anything truly urgent requires a phone call.",
+      "During the first month, Dubois expected her phone to ring every evening.",
+      "It rang twice.",
+      "“We discovered that almost nothing is urgent,” she says.",
+      "“And I discovered how the story ends.”"
+     ]
+    ],
+    "gloss": [
+     [
+      "buzzed",
+      "רטט, זמזם"
+     ],
+     [
+      "urgent",
+      "דחוף"
+     ],
+     [
+      "advertising agency",
+      "משרד פרסום"
+     ],
+     [
+      "appreciate",
+      "מעריכים"
+     ],
+     [
+      "erased",
+      "מחקה"
+     ],
+     [
+      "committed",
+      "מחויבים"
+     ],
+     [
+      "Merely",
+      "רק, עצם ה..."
+     ],
+     [
+      "tense",
+      "מתוחים"
+     ],
+     [
+      "constantly available",
+      "זמינים כל הזמן"
+     ],
+     [
+      "vary",
+      "משתנים, שונים זה מזה"
+     ],
+     [
+      "forbidden",
+      "אסור להם"
+     ],
+     [
+      "guilty",
+      "אשם"
+     ],
+     [
+      "suit",
+      "להתאים ל..."
+     ],
+     [
+      "object",
+      "מתנגדים"
+     ],
+     [
+      "enforce",
+      "לאכוף"
+     ],
+     [
+      "compromise",
+      "פשרה"
+     ],
+     [
+      "delivers",
+      "מעבירה"
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 1,
+      "q": "What do we understand about the message that Dubois received?",
+      "o": [
+       "It was about her son.",
+       "She decided not to answer it.",
+       "It was not really urgent.",
+       "It arrived early in the morning."
+      ],
+      "a": [
+       2
+      ],
+      "tr": [
+       "T",
+       "O",
+       "",
+       "T"
+      ],
+      "ev": [
+       4
+      ],
+      "why": "“Could easily have waited until the morning” means that it was not urgent, although the manager used that word."
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 2,
+      "q": "Give ONE example of how technology helps working parents.",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "They can"
+      ],
+      "ans": "leave early to pick up their children. / complete a report after dinner.",
+      "ok": [
+       [
+        [
+         "leave|pick|early"
+        ]
+       ],
+       [
+        [
+         "report|dinner"
+        ]
+       ],
+       [
+        [
+         "anywhere"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "Look for “Parents, for example”. There are two correct answers in the sentence. Write only one."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 2,
+      "q": "Why do many employees check their work messages on vacation?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because they are afraid of"
+      ],
+      "ans": "seeming less committed than their colleagues.",
+      "ok": [
+       [
+        [
+         "seem|seeming|less|committed|look|looking"
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "The words “because they are afraid of” are in the text. Continue from there."
+     },
+     {
+      "t": "two",
+      "p": 10,
+      "w": 3,
+      "q": "What do we learn about employees who are always available? Tick TWO correct answers.",
+      "o": [
+       "They earn more money.",
+       "They sleep less than others.",
+       "They make fewer mistakes.",
+       "Their brains recover quickly.",
+       "They may decide to leave their jobs.",
+       "They feel relaxed when they expect a message."
+      ],
+      "a": [
+       1,
+       4
+      ],
+      "tr": [
+       "N",
+       "",
+       "O",
+       "O",
+       "",
+       "O"
+      ],
+      "ev": [
+       4
+      ],
+      "why": "“More likely to leave their jobs” = may decide to leave. The text says more mistakes, not fewer."
+     },
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 4,
+      "q": "What does paragraph IV describe?",
+      "o": [
+       "Different ways to protect employees’ free time.",
+       "Why managers send messages in an emergency.",
+       "How large companies choose their workers.",
+       "Why employees feel guilty at work."
+      ],
+      "a": [
+       0
+      ],
+      "tr": [
+       "",
+       "T",
+       "T",
+       "T"
+      ],
+      "ev": [
+       0,
+       1
+      ],
+      "why": "“The details vary” tells you that the paragraph shows different laws with one purpose: free time without messages."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 5,
+      "q": "According to Dahl, what will his clients do if nobody answers them in the evening?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "They will"
+      ],
+      "ans": "find another company.",
+      "ok": [
+       [
+        [
+         "another|other|different|leave"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "The sentence begins with “If nobody”. The result comes after “they will”."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 5,
+      "q": "Why is it difficult to enforce the laws?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because workers"
+      ],
+      "ans": "rarely complain about their (own) managers.",
+      "ok": [
+       [
+        [
+         "complain|complaining"
+        ]
+       ]
+      ],
+      "ev": [
+       5
+      ],
+      "why": "“Rarely” means almost never. Copy the words after “because workers”."
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 6,
+      "q": "When does the computer system deliver messages that are sent in the evening?",
+      "ins": "ANSWER THE QUESTION.",
+      "leads": [
+       ""
+      ],
+      "ans": "At eight the next morning.",
+      "ok": [
+       [
+        [
+         "eight|8|morning"
+        ]
+       ]
+      ],
+      "ev": [
+       1
+      ],
+      "why": "“Those sent in the evening” are the messages in the question. The question asks when, so look for a time."
+     }
+    ]
+   }
+  ],
+  "writing": {
+   "min": 120,
+   "max": 140,
+   "pts": 40,
+   "topic": "Some people would like to work from home, and others prefer to work in an office. What is your opinion? Give reasons and examples to explain it.",
+   "yes": [
+    "You save time and money on travel.",
+    "You can plan your own day.",
+    "Parents can be near their children."
+   ],
+   "no": [
+    "You meet people and learn from them.",
+    "It is easier to separate work and home.",
+    "There are fewer distractions."
+   ],
+   "sides": [
+    "For working from home",
+    "For working in an office"
+   ],
+   "model": "In my opinion, it is better to work in an office than at home. First of all, people learn a lot from the workers around them. For example, when my sister started her first job, she asked her colleagues questions every day, and they were happy to help. In addition, an office separates work from private life. When people leave the building, they can forget about work and rest. However, some people say that working from home saves time because there is no need to travel. This is true, but many of them feel lonely and work until late at night. In conclusion, although working from home is comfortable, I would like to work in a place where I can meet people, share ideas and make new friends."
+  }
+ },
+ {
+  "id": "g4",
+  "paper": "G",
+  "n": 4,
+  "parts": [
+   {
+    "title": "The Return of the Wolf",
+    "paras": [
+     [
+      "For nearly a century, nobody in the Arden Mountains had heard a wolf howl.",
+      "Hunters had killed the last one in the 1920s, and most people considered this a victory over a dangerous enemy.",
+      "Then, eleven years ago, a forest ranger noticed unusual tracks in the snow.",
+      "Wolves had crossed the border from a neighboring country, and they had come to stay.",
+      "Today, about ninety of them live in the region."
+     ],
+     [
+      "Ecologists were delighted.",
+      "Without wolves, the number of deer in the mountains had grown out of control.",
+      "The deer ate the young trees, so the forest could not renew itself, and many birds lost their homes.",
+      "“A large predator keeps the whole system in balance,” explains ecologist Ingrid Sol.",
+      "“The deer no longer stay in one place for long, and this gives the plants a chance to recover.”",
+      "In some valleys, young trees are growing for the first time in decades."
+     ],
+     [
+      "For local farmers, however, the wolves are anything but good news.",
+      "Last year alone, they killed more than four hundred sheep.",
+      "Tomas Riva, whose family has raised sheep for five generations, lost thirty in a single night.",
+      "“People in the city love wolves because they only see them on television,” he says.",
+      "The government compensates farmers for every animal that is killed, but first they must prove that a wolf was responsible.",
+      "This can take months."
+     ],
+     [
+      "The authorities have therefore begun to invest in prevention.",
+      "Farmers can receive money for electric fences and for specially trained dogs, which live with the sheep and defend them.",
+      "The results are promising: on farms that use both methods, the number of attacks has fallen by half.",
+      "Nevertheless, many farmers hesitate to join the program.",
+      "The dogs must be fed and trained throughout the year, and they sometimes frighten hikers."
+     ],
+     [
+      "Tourism, meanwhile, has brought an unexpected benefit.",
+      "Thousands of people now visit the region in the hope of seeing a wolf or at least hearing one.",
+      "Few of them succeed, since wolves avoid humans whenever possible, but hotels are busy even in winter.",
+      "Some farmers have started to rent out rooms.",
+      "Others feel that the profits go to the wrong people.",
+      "“The hotels get the tourists, and we get the wolves,” says Riva."
+     ],
+     [
+      "Should the number of wolves be limited?",
+      "The farmers’ organization has demanded permission to shoot some of them.",
+      "Sol is opposed to the idea.",
+      "She argues that when hunters kill the leaders of a group, the younger wolves separate and attack sheep even more often, because sheep are easier to catch than deer.",
+      "The government has promised to decide by the end of the year.",
+      "Whatever it decides, both sides agree on one point: the wolves will not leave by themselves, so people will have to learn to live with them."
+     ]
+    ],
+    "gloss": [
+     [
+      "howl",
+      "מיילל"
+     ],
+     [
+      "tracks",
+      "עקבות"
+     ],
+     [
+      "border",
+      "גבול"
+     ],
+     [
+      "deer",
+      "איילים"
+     ],
+     [
+      "renew itself",
+      "להתחדש"
+     ],
+     [
+      "predator",
+      "טורף"
+     ],
+     [
+      "balance",
+      "איזון"
+     ],
+     [
+      "valleys",
+      "עמקים"
+     ],
+     [
+      "anything but",
+      "ממש לא"
+     ],
+     [
+      "raised",
+      "גידלה"
+     ],
+     [
+      "compensates",
+      "מפצה"
+     ],
+     [
+      "prove",
+      "להוכיח"
+     ],
+     [
+      "prevention",
+      "מניעה"
+     ],
+     [
+      "fences",
+      "גדרות"
+     ],
+     [
+      "hesitate",
+      "מהססים"
+     ],
+     [
+      "profits",
+      "רווחים"
+     ],
+     [
+      "permission",
+      "אישור"
+     ],
+     [
+      "opposed to",
+      "מתנגדת ל..."
+     ]
+    ],
+    "qs": [
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 1,
+      "q": "What do we learn from paragraph I?",
+      "o": [
+       "Why hunters came to the Arden Mountains.",
+       "How wolves returned to the Arden Mountains.",
+       "How many wolves were killed in the 1920s.",
+       "Why the wolves left the neighboring country."
+      ],
+      "a": [
+       1
+      ],
+      "tr": [
+       "N",
+       "",
+       "T",
+       "N"
+      ],
+      "ev": [
+       3
+      ],
+      "why": "The paragraph tells how the wolves came back: they crossed the border. It doesn’t say why they left the other country."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 2,
+      "q": "Why couldn’t the forest renew itself when there were no wolves?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because the deer"
+      ],
+      "ans": "ate the young trees.",
+      "ok": [
+       [
+        [
+         "ate|eat|eating|eaten"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "“So” connects the reason (the deer ate the trees) to the result."
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 3,
+      "q": "What must farmers prove before the government pays them?",
+      "ins": "COMPLETE THE SENTENCE.",
+      "leads": [
+       "They must prove that"
+      ],
+      "ans": "a wolf was responsible (killed the animal).",
+      "ok": [
+       [
+        [
+         "wolf|wolves"
+        ]
+       ]
+      ],
+      "ev": [
+       4
+      ],
+      "why": "“Compensates” means pays for the damage. Continue the words “they must prove that”."
+     },
+     {
+      "t": "two",
+      "p": 10,
+      "w": 4,
+      "q": "What do we learn about the program from paragraph IV? Tick TWO correct answers.",
+      "o": [
+       "All the farmers have joined it.",
+       "It teaches hikers to protect sheep.",
+       "It helps farmers pay for fences and dogs.",
+       "It works only in the winter.",
+       "The dogs in it live in the hikers’ homes.",
+       "It has reduced the number of attacks."
+      ],
+      "a": [
+       2,
+       5
+      ],
+      "tr": [
+       "O",
+       "T",
+       "",
+       "O",
+       "O",
+       ""
+      ],
+      "ev": [
+       1,
+       2
+      ],
+      "why": "“Has fallen by half” = there are fewer attacks. Many farmers hesitate, so not all of them have joined."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 5,
+      "q": "Why do only a few tourists see a wolf?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because wolves"
+      ],
+      "ans": "avoid humans (whenever possible).",
+      "ok": [
+       [
+        [
+         "avoid|avoiding|hide|away"
+        ]
+       ]
+      ],
+      "ev": [
+       2
+      ],
+      "why": "“Since” here means because."
+     },
+     {
+      "t": "mc",
+      "p": 6,
+      "w": 5,
+      "q": "What does Riva mean when he says, “The hotels get the tourists, and we get the wolves”?",
+      "o": [
+       "Tourists should stay on farms.",
+       "The hotels should help to feed the wolves.",
+       "The wolves have moved away from the hotels.",
+       "The hotels earn money, but the farmers have the problems."
+      ],
+      "a": [
+       3
+      ],
+      "tr": [
+       "T",
+       "N",
+       "T",
+       ""
+      ],
+      "ev": [
+       4
+      ],
+      "why": "The sentence before his words explains them: the profits (money) go to the wrong people."
+     },
+     {
+      "t": "open",
+      "p": 8,
+      "w": 6,
+      "q": "According to Sol, why do the younger wolves attack sheep?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "Because sheep are"
+      ],
+      "ans": "easier to catch than deer.",
+      "ok": [
+       [
+        [
+         "easy|easier"
+        ]
+       ]
+      ],
+      "ev": [
+       3
+      ],
+      "why": "The beginning of the answer is in the text. Continue from “because sheep are”."
+     },
+     {
+      "t": "open",
+      "p": 7,
+      "w": 6,
+      "q": "What will people have to do, according to both sides?",
+      "ins": "COMPLETE THE ANSWER.",
+      "leads": [
+       "They will have to"
+      ],
+      "ans": "learn to live with the wolves.",
+      "ok": [
+       [
+        [
+         "learn|live"
+        ]
+       ]
+      ],
+      "ev": [
+       5
+      ],
+      "why": "“Both sides agree on one point” shows you the sentence. “Them” = the wolves."
+     }
+    ]
+   }
+  ],
+  "writing": {
+   "min": 120,
+   "max": 140,
+   "pts": 40,
+   "topic": "Some people think that wild animals should not be kept in zoos. What is your opinion? Give reasons and examples to explain it.",
+   "yes": [
+    "Animals need a lot of space.",
+    "They cannot hunt or live naturally.",
+    "We can watch them in films."
+   ],
+   "no": [
+    "Zoos protect animals that are in danger.",
+    "Children learn about nature.",
+    "Animals get food and medical care."
+   ],
+   "sides": [
+    "Against zoos",
+    "For zoos"
+   ],
+   "model": "In my opinion, wild animals should not be kept in zoos. First of all, these animals need a lot of space. For example, when I visited a zoo last year, I saw a tiger that walked in a small circle again and again. It looked bored and unhappy. In addition, animals in a zoo cannot behave naturally, because they do not have to hunt or look for a home. However, some people say that zoos protect animals that are in danger. This is a good reason, but we can protect them in large nature reserves, where they are almost free. In conclusion, I believe that people can learn about wild animals from good films, and that the animals themselves should live in nature, where they belong."
+  }
  }
 ];
 const TOPICS = [
@@ -3348,4 +6638,4 @@ const TOPICS = [
  "Should the age for a driver’s license be higher?"
 ];
 // Start of each sentence in the recordings, in seconds.
-const TIMES = {"a1-t1p3": [0.15, 6.05, 8.8, 12.17], "a1-t2p1": [2.78, 7.58, 11.9, 15.23], "a2-t1p1": [2.66, 7.26, 9.56, 11.43, 17.14], "a2-t2p2": [0.15, 2.09, 6.43, 11.08, 15.42], "c1-t1p2": [0.15, 3.47, 6.92, 12.1, 15.7, 17.68, 21.58, 23.86], "c2-t1p2": [0.15, 5.33, 8.54, 14.13, 17.96], "e1-t1p2": [0.15, 10.0, 12.02, 14.83, 20.31, 25.06], "e2-t1p4": [0.15, 3.86, 9.5, 16.07, 19.39, 21.9, 30.09, 32.62], "g1-t1p2": [0.15, 2.13, 8.08, 10.54, 18.77, 20.71, 22.5, 26.16], "g1-t1p6": [0.15, 1.85, 6.52, 12.93, 19.73, 26.58, 30.16], "g2-t1p3": [0.15, 2.41, 13.34, 17.5, 23.53, 26.6], "a1-t1p1": [2.14, 5.62, 10.9, 14.27], "a1-t2p3": [0.15, 2.49, 6.62, 9.65, 15.38], "a2-t1p3": [0.15, 3.79, 8.18, 11.91, 14.61], "a2-t2p4": [0.15, 2.98, 5.69, 9.93, 12.76], "c1-t1p4": [0.15, 5.52, 8.97, 13.08, 18.26, 23.21], "c2-t1p4": [0.15, 4.86, 7.69, 12.68, 15.92, 20.33, 22.71], "e1-t1p4": [0.15, 3.02, 7.39, 13.0, 15.85, 22.59], "e2-t1p2": [0.15, 2.47, 8.08, 13.7, 19.86, 23.7], "g1-t1p4": [0.15, 2.88, 9.1, 15.17, 27.69], "g2-t1p1": [2.51, 4.04, 5.85, 11.11, 12.49, 20.87], "g2-t1p5": [0.15, 2.92, 10.49, 17.95], "a1-t1p2": [0.15, 3.52, 7.76, 12.57, 15.57], "a1-t2p4": [0.15, 2.6, 7.01, 10.42, 14.57], "a2-t1p4": [0.15, 4.18, 7.97, 12.19], "a2-t2p1": [2.49, 5.57, 8.83, 11.66], "c1-t1p1": [2.64, 8.07, 11.05, 15.31, 21.52], "c2-t1p1": [2.66, 7.11, 11.44, 15.16, 20.02, 23.66], "e1-t1p1": [2.17, 6.47, 12.78, 16.74, 20.88], "e1-t1p5": [0.15, 5.16, 12.98, 19.48, 23.51], "e2-t1p3": [0.15, 5.09, 9.53, 11.93, 18.16, 23.1], "g1-t1p1": [2.4, 10.97, 14.29, 16.78, 26.27], "g1-t1p5": [0.15, 3.22, 7.73, 15.88], "g2-t1p2": [0.15, 6.46, 13.26, 17.99, 24.85, 31.57], "g2-t1p6": [0.15, 2.98, 8.35, 15.71, 23.38, 25.77, 27.0], "a1-t1p4": [0.15, 4.33, 8.37, 11.38], "a1-t2p2": [0.15, 4.62, 8.48, 11.14, 14.7], "a2-t1p2": [0.15, 2.0, 4.85, 9.9, 13.27, 17.21], "a2-t2p3": [0.15, 3.24, 7.14, 12.1, 14.89], "c1-t1p3": [0.15, 4.24, 8.08, 11.46, 15.81, 20.3, 25.53], "c2-t1p3": [0.15, 4.03, 8.37, 12.08, 16.96, 21.09, 27.98], "e1-t1p3": [0.15, 3.96, 11.1, 15.05, 20.74, 22.99, 29.22], "e2-t1p1": [2.64, 8.73, 14.25, 16.14, 19.4], "e2-t1p5": [0.15, 4.11, 7.54, 11.7, 15.3, 18.62], "g1-t1p3": [0.15, 5.16, 10.93, 15.26, 19.95], "g2-t1p4": [0.15, 4.86, 11.87, 20.12]};
+const TIMES = {"a1-t1p3": [0.15, 6.05, 8.8, 12.17], "a1-t2p1": [2.78, 7.58, 11.9, 15.23], "a2-t1p1": [2.66, 7.26, 9.56, 11.43, 17.14], "a2-t2p2": [0.15, 2.09, 6.43, 11.08, 15.42], "c1-t1p2": [0.15, 3.47, 6.92, 12.1, 15.7, 17.68, 21.58, 23.86], "c2-t1p2": [0.15, 5.33, 8.54, 14.13, 17.96], "e1-t1p2": [0.15, 10.0, 12.02, 14.83, 20.31, 25.06], "e2-t1p4": [0.15, 3.86, 9.5, 16.07, 19.39, 21.9, 30.09, 32.62], "g1-t1p2": [0.15, 2.13, 8.08, 10.54, 18.77, 20.71, 22.5, 26.16], "g1-t1p6": [0.15, 1.85, 6.52, 12.93, 19.73, 26.58, 30.16], "g2-t1p3": [0.15, 2.41, 13.34, 17.5, 23.53, 26.6], "a1-t1p1": [2.14, 5.62, 10.9, 14.27], "a1-t2p3": [0.15, 2.49, 6.62, 9.65, 15.38], "a2-t1p3": [0.15, 3.79, 8.18, 11.91, 14.61], "a2-t2p4": [0.15, 2.98, 5.69, 9.93, 12.76], "c1-t1p4": [0.15, 5.52, 8.97, 13.08, 18.26, 23.21], "c2-t1p4": [0.15, 4.86, 7.69, 12.68, 15.92, 20.33, 22.71], "e1-t1p4": [0.15, 3.02, 7.39, 13.0, 15.85, 22.59], "e2-t1p2": [0.15, 2.47, 8.08, 13.7, 19.86, 23.7], "g1-t1p4": [0.15, 2.88, 9.1, 15.17, 27.69], "g2-t1p1": [2.51, 4.04, 5.85, 11.11, 12.49, 20.87], "g2-t1p5": [0.15, 2.92, 10.49, 17.95], "a1-t1p2": [0.15, 3.52, 7.76, 12.57, 15.57], "a1-t2p4": [0.15, 2.6, 7.01, 10.42, 14.57], "a2-t1p4": [0.15, 4.18, 7.97, 12.19], "a2-t2p1": [2.49, 5.57, 8.83, 11.66], "c1-t1p1": [2.64, 8.07, 11.05, 15.31, 21.52], "c2-t1p1": [2.66, 7.11, 11.44, 15.16, 20.02, 23.66], "e1-t1p1": [2.17, 6.47, 12.78, 16.74, 20.88], "e1-t1p5": [0.15, 5.16, 12.98, 19.48, 23.51], "e2-t1p3": [0.15, 5.09, 9.53, 11.93, 18.16, 23.1], "g1-t1p1": [2.4, 10.97, 14.29, 16.78, 26.27], "g1-t1p5": [0.15, 3.22, 7.73, 15.88], "g2-t1p2": [0.15, 6.46, 13.26, 17.99, 24.85, 31.57], "g2-t1p6": [0.15, 2.98, 8.35, 15.71, 23.38, 25.77, 27.0], "a1-t1p4": [0.15, 4.33, 8.37, 11.38], "a1-t2p2": [0.15, 4.62, 8.48, 11.14, 14.7], "a2-t1p2": [0.15, 2.0, 4.85, 9.9, 13.27, 17.21], "a2-t2p3": [0.15, 3.24, 7.14, 12.1, 14.89], "c1-t1p3": [0.15, 4.24, 8.08, 11.46, 15.81, 20.3, 25.53], "c2-t1p3": [0.15, 4.03, 8.37, 12.08, 16.96, 21.09, 27.98], "e1-t1p3": [0.15, 3.96, 11.1, 15.05, 20.74, 22.99, 29.22], "e2-t1p1": [2.64, 8.73, 14.25, 16.14, 19.4], "e2-t1p5": [0.15, 4.11, 7.54, 11.7, 15.3, 18.62], "g1-t1p3": [0.15, 5.16, 10.93, 15.26, 19.95], "g2-t1p4": [0.15, 4.86, 11.87, 20.12], "a3-t1p1": [2.32, 5.21, 11.48, 16.78], "a3-t1p2": [0.15, 2.26, 5.28, 9.14, 11.84, 15.23], "a3-t1p3": [0.15, 5.07, 9.72, 13.6], "a3-t1p4": [0.15, 4.2, 6.5, 8.82, 12.57, 15.8], "a3-t2p1": [2.42, 7.24, 10.33, 15.06, 17.1], "a3-t2p2": [0.15, 3.69, 8.52, 11.27, 14.57], "a3-t2p3": [0.15, 4.48, 6.8, 9.71, 13.53], "a3-t2p4": [0.15, 5.56, 10.08, 12.19, 15.72], "a4-t1p1": [2.23, 5.66, 9.47, 12.88, 16.86], "a4-t1p2": [0.15, 3.71, 6.77, 10.59, 14.72], "a4-t1p3": [0.15, 2.66, 6.05, 8.82, 13.36, 18.24], "a4-t1p4": [0.15, 3.47, 8.42, 11.4, 13.4, 15.72, 18.7], "a4-t2p1": [2.27, 3.7, 8.81, 12.62, 14.8, 18.08], "a4-t2p2": [0.15, 3.62, 7.31, 10.42, 13.23], "a4-t2p3": [0.15, 3.45, 6.16, 9.78, 11.69, 14.42], "a4-t2p4": [0.15, 4.3, 8.54, 10.91, 13.57, 16.38], "c3-t1p1": [2.66, 7.05, 11.24, 14.59, 17.91, 22.02, 23.85], "c3-t1p2": [0.15, 1.72, 8.59, 12.0, 16.73, 20.84, 25.5], "c3-t1p3": [0.15, 4.3, 10.23, 12.25, 16.49, 23.97], "c3-t1p4": [0.15, 4.97, 11.45, 14.47, 17.26, 19.54, 22.97], "c4-t1p1": [2.46, 7.41, 11.58, 19.17, 24.48], "c4-t1p2": [0.15, 2.94, 7.33, 12.19, 18.16, 23.8], "c4-t1p3": [0.15, 3.43, 8.46, 14.73, 18.18, 22.63], "c4-t1p4": [0.15, 5.61, 10.81, 14.62, 18.11, 22.08], "e3-t1p1": [2.12, 9.5, 14.0, 16.49, 24.97, 30.96], "e3-t1p2": [0.15, 2.49, 5.69, 12.85, 16.92, 20.43, 23.48, 27.5], "e3-t1p3": [0.15, 6.2, 13.64, 17.88, 23.23, 26.26], "e3-t1p4": [0.15, 3.22, 10.46, 14.58, 21.95, 25.36], "e3-t1p5": [0.15, 3.24, 8.54, 13.23, 19.26, 21.93, 24.72], "e4-t1p1": [2.25, 7.05, 14.17, 19.73, 22.18, 25.76], "e4-t1p2": [0.15, 6.18, 9.82, 12.27, 14.51, 21.16, 25.06, 27.21], "e4-t1p3": [0.15, 3.45, 8.22, 13.87, 19.2, 22.78, 25.21], "e4-t1p4": [0.15, 2.34, 6.69, 9.8, 13.93, 18.17, 24.22], "e4-t1p5": [0.15, 3.84, 8.99, 15.43, 21.48, 26.21], "g3-t1p1": [2.36, 9.26, 13.57, 18.66, 23.48], "g3-t1p2": [0.15, 3.32, 10.7, 16.84, 22.64], "g3-t1p3": [0.15, 2.24, 8.2, 12.17, 15.0, 23.87], "g3-t1p4": [0.15, 6.33, 7.99, 15.05, 22.44], "g3-t1p5": [0.15, 4.09, 10.7, 15.81, 18.13, 26.3], "g3-t1p6": [0.15, 3.34, 12.38, 15.66, 20.25, 21.82, 25.36], "g4-t1p1": [2.34, 7.2, 15.83, 21.44, 26.32], "g4-t1p2": [0.15, 2.26, 6.94, 13.36, 19.31, 25.28], "g4-t1p3": [0.15, 4.48, 8.08, 14.79, 20.33, 28.05], "g4-t1p4": [0.15, 4.11, 11.77, 18.48, 22.36], "g4-t1p5": [0.15, 4.09, 10.12, 17.46, 20.29, 23.46], "g4-t1p6": [0.15, 2.43, 7.31, 9.58, 19.46, 23.27]};
