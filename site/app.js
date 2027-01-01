@@ -41,8 +41,8 @@ const W = {
   wnote: ['את הכתיבה בודק המורה.', 'Your teacher checks the writing.'], qs: ['השאלות', 'Questions'], up: ['הזמן נגמר. אפשר להמשיך ולסיים.', 'Time is up. You can still finish.'], noau: ['ההקלטה לא נטענה. נסו שוב.', 'The recording did not load. Try again.'],
 };
 const PAPER = {
-  A: { min: 75, lv: [3], day: 'Wed, Jan 20', parts: [['read', 100]] }, C: { min: 90, lv: [3, 4], day: 'Thu, Jan 21', parts: [['read', 70], ['wri', 30]] },
-  E: { min: 75, lv: [4, 5], day: 'Wed, Jan 20', parts: [['read', 70], ['voc', 30]] }, G: { min: 105, lv: [5], day: 'Thu, Jan 21', parts: [['read', 60], ['wri', 40]] } };
+  A: { min: 75, lv: [3], day: 'Wed, Jan 20, 12:00', parts: [['read', 100]] }, C: { min: 90, lv: [3, 4], day: 'Thu, Jan 21, 12:00', parts: [['read', 70], ['wri', 30]] },
+  E: { min: 75, lv: [4, 5], day: 'Wed, Jan 20, 14:00', parts: [['read', 70], ['voc', 30]] }, G: { min: 105, lv: [5], day: 'Thu, Jan 21, 14:00', parts: [['read', 60], ['wri', 40]] } };
 const MOE = 'https://meyda.education.gov.il/', OLD = MOE + 'sheeloney_bagrut/pitronot_bagrut/';
 const REAL = { A: ['2026/1/016381-7-HEB-1300-1415', '2026/6/016381-7-HEB-1330-1500', '2025/1/016381-7-HEB-1300-1415', '2025/6/016381-7-HEB-1300-1415', '2024/1/016381-7-HEB-1330-1500', '2024/6/016381-7-HEB-1330-1500'], C: ['2026/1/016382-8-HEB-1200-1330', '2026/6/016382-7-HEB-1130-1315', '2025/1/016382-7-HEB-1200-1330', '2025/6/016382-7-HEB-1200-1330', '2024/1/016382-7-HEB-1130-1315', '2024/6/016382-7-HEB-1200-1345'], E: ['2026/1/016471-7-HEB-1100-1215', '2026/6/016471-7-HEB-1100-1230', '2025/1/016471-7-HEB-1100-1215', '2025/6/016471-7-HEB-1100-1215', '2024/1/016471-7-HEB-1100-1230', '2024/6/016471-7-HEB-1100-1230'], G: ['2026/1/016582-7-HEB-1400-1545', '2026/6/016582-8-HEB-1400-1600', '2025/1/016582-7-HEB-1400-1545', '2025/6/016582-7-HEB-1430-1615', '2024/1/016582-7-HEB-1400-1600', '2024/6/016582-7-HEB-1430-1630'] };
 const FRAME = ['In my opinion, …', 'First of all, … For example, …', 'In addition, … For example, …', 'However, some people say that … This is true, but …', 'In conclusion, …'];

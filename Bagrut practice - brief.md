@@ -68,7 +68,7 @@ To change a text or a question: edit `content/content.py`, run `python content/c
 - `npm test` checks the logic, not the layout. After a design change, look at the page at phone size.
 - Nobody has listened to the recordings for quality. All 270 files load.
 - No teacher has checked practices 3 and 4 yet.
-- The day of each paper (A and E on January 20, C and G on January 21) comes from exam-prep sites. It wasn't confirmed on a Ministry page.
+- The Ministry says exam dates can still change. Check its exams page again a few days before the exam: https://exams.education.gov.il/
 - The real E and G papers have line numbers beside the text. Here the questions point to paragraphs only.
 - The teacher can't see results unless a student sends them.
 
@@ -76,5 +76,6 @@ To change a text or a question: edit `content/content.py`, run `python content/c
 
 - The Ministry's exam archive: https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/bagrut-archives/
 - The Ministry's 2027 focus page, with the paper C topics: https://meyda.education.gov.il/files/portal_talmidim/mikud/2027/english.pdf
+- The day and start time of each paper (January 20: A 12:00, E 14:00; January 21: C 12:00, G 14:00) come from the Ministry's final winter 2027 table, updated December 15, 2026 and checked January 1, 2027: https://meyda.education.gov.il/files/Exams/LuachWinExams2027HOURS.xlsx
 - Essay length deductions: https://meyda.education.gov.il/files/Pop/0files/english/Chativa-Elyona/GeneralGuidelineswithclarifications25.pdf
 - The vocabulary in paper E comes from Band III Core I, lists A and B (`e1`, `e2`), and from the vocabulary parts of the real 2024 and 2025 papers (`e3`, `e4`). The definitions are ours.
