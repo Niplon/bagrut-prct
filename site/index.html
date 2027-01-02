@@ -9,7 +9,7 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#11162b);--ink:light-dark(#141a33,#edf0fb);--soft:light-dark(#4b5375,#b3bbdd);--line:light-dark(#cfd5ea,#39426b);
---field:light-dark(#2447c8,#1b2f86);--panel:light-dark(#f3f5fd,#1a2142);--blue:light-dark(#2447c8,#8ea6ff);--bluebg:light-dark(#e4eaff,#26336f);
+--field:light-dark(#2447c8,#1b2f86);--go:light-dark(#2447c8,#3d5fe0);--panel:light-dark(#f3f5fd,#1a2142);--blue:light-dark(#2447c8,#8ea6ff);--bluebg:light-dark(#e4eaff,#26336f);
 --orange:light-dark(#b8450a,#ffab78);--orangebg:light-dark(#ffe9dc,#4a2a18);--mark:light-dark(#ffe45c,#6b5a00);--say:light-dark(#cfe0ff,#31458f);
 --ok:light-dark(#0d6b3f,#7fe0ad);--okbg:light-dark(#dcf5e7,#12402b);--no:light-dark(#a8232f,#ff9fa8);--nobg:light-dark(#fde4e6,#4a1d24);--fs:1}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -25,7 +25,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 h1,h2,h3,p{margin:0}a{color:var(--blue)}
 .btn{min-height:48px;padding:8px 20px;border-radius:12px;font-weight:600;background:var(--panel);border:2px solid var(--line)}
 button.btn{text-align:center}
-.btn.main{background:var(--field);border-color:var(--field);color:#fff}
+.btn.main{background:var(--go);border-color:var(--go);color:#fff}
 .btn.small{min-height:44px;padding:6px 14px;font-weight:500;font-size:15px}
 .btn[disabled]{opacity:.45;cursor:default}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -82,7 +82,7 @@ svg{display:block}
 .modes button{border-radius:14px;padding:18px;text-align:start;background:var(--panel);border:2px solid var(--line);display:block}
 .modes [dir=rtl]{text-align:right}
 .modes b{font-size:21px;display:block}
-.modes button.main{background:var(--field);border-color:var(--field);color:#fff}
+.modes button.main{background:var(--go);border-color:var(--go);color:#fff}
 .chk{display:flex;gap:12px;align-items:center;min-height:44px}.chk input{width:24px;height:24px;flex:none;accent-color:#2447c8}
 
 /* runner */
