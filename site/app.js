@@ -24,14 +24,18 @@ const W = {
   mp: ['תרגול', 'Practice'], mp2: ['בדיקה אחרי כל שאלה, עם רמזים והקראה', 'Check after every question, with hints and audio'], mt: ['מבחן', 'Test'], mt2: ['שעון, בלי רמזים. הבדיקה בסוף', 'A clock and no hints. Checking at the end'],
   extra: ['תוספת זמן של 25%', '25% extra time'], cont: ['להמשיך מאיפה שעצרתי', 'Continue where I stopped'], again: ['להתחיל מחדש', 'Start again'], home: ['לכל השאלונים', 'All papers'], res: ['לתוצאות', 'See results'],
   r1: ['קודם קוראים את הטקסט', 'First, read the text'], r2: ['לוחצים על מספר הפסקה כדי לשמוע אותה.', 'Press a paragraph number to hear it.'], r3: ['מילה עם קו נקודות: לוחצים עליה ורואים תרגום.', 'Press a word with a dotted line to see it in Hebrew.'], r4: ['אחרי הקריאה עוברים לשאלות. הטקסט נשאר פתוח.', 'Then go to the questions. The text stays open.'], r5: ['צעד 0: כותבים 3 מילים ליד כל פסקה. על מה היא?', 'Step 0: write 3 words for every paragraph. What is it about?'], map: ['3 מילים על הפסקה', '3 words about it'],
-  slow: ['קצב איטי', 'Slow'], norm: ['קצב רגיל', 'Normal speed'], listen: ['להקשיב לשאלה', 'Listen'], tr: ['תרגום השאלה', 'Question in Hebrew'],
-  where: ['איפה לחפש?', 'Where to look?'], show: ['להראות את המשפט', 'Show the sentence'], check: ['בדיקה', 'Check'], giveup: ['להראות תשובה', 'Show the answer'],
+  slow: ['קצב איטי', 'Slow'], norm: ['קצב רגיל', 'Normal speed'], listen: ['להקשיב לשאלה', 'Listen'],
+  help: ['עזרה', 'Help'], skip: ['דילוג', 'Skip'], htr: ['הנה תרגום השאלה.', 'Here is the question in Hebrew.'], hwhere: ['התשובה בפסקה #. אפשר גם להקשיב לה.', 'The answer is in paragraph #. You can listen to it too.'], hshow: ['המשפט מסומן בצהוב.', 'The sentence is marked in yellow.'],
+  qof: ['שאלה # מתוך ~', 'Question # of ~'], txt: ['קריאת הטקסט', 'Read the text'], listq: ['כל השאלות', 'All questions'], full: ['כל הטקסט', 'Full text'], foc: ['רק הפסקה', 'Focus'], toq: ['לשאלות', 'To the questions'],
+  rest: ['עצירה קצרה', 'Quick stop'], rest2: ['סיימת # מתוך ~ שאלות. הכול שמור.', 'You have finished # of ~ questions. Everything is saved.'], rest3: ['אפשר להמשיך עכשיו, או לחזור אחר כך לאותו מקום.', 'Go on now, or come back later to the same place.'], on: ['להמשיך', 'Continue'], brk: ['הפסקה', 'Take a break'],
+  partn: ['חלק # מתוך ~', 'Part # of ~'], whelp: ['עזרה לכתיבה', 'Writing help'], wopt: ['אפשרויות', 'Options'], here: ['להתחיל כאן', 'Start here'], lvq: ['כמה יחידות?', 'How many points?'], clock: ['שעון', 'Clock'], clockh: ['להציג או להסתיר את השעון', 'Show or hide the clock'],
+  check: ['בדיקה', 'Check'], giveup: ['להראות תשובה', 'Show the answer'],
   icirc: ['הקיפו את התשובה הנכונה.', 'Circle the number of the correct answer.'], itwo: ['סמנו שתי תשובות.', 'Mark two answers.'], iopen: ['השלימו לפי הטקסט. מותר להעתיק מהטקסט.', 'Answer from the text. You may copy words.'], iopen0: ['ענו לפי הטקסט. מותר להעתיק מהטקסט.', 'Answer from the text. You may copy words.'], iopen2: ['כתבו שתי תשובות לפי הטקסט.', 'Write two answers from the text.'], imat: ['לכל הגדרה בוחרים את מספר המילה המתאימה. שלוש מילים נשארות בחוץ.', 'Choose the number of the word for every definition. Three words stay out.'],
   yes: ['נכון!', 'Correct!'], no: ['עוד לא. נסו שוב.', 'Not yet. Try again.'], no2: ['לא נכון הפעם', 'Not this time'], half: ['נכון בניסיון השני: חצי מהנקודות', 'Correct on the second try: half the points'], part: ['חלק מהתשובה נכון', 'Part of it is correct'],
   N: ['התשובה שבחרת לא כתובה בפסקה.', 'The answer you chose is not written in the paragraph.'], O: ['התשובה שבחרת הפוכה או שונה ממה שכתוב.', 'The answer you chose is different from what the text says.'], T: ['מלכודת: יש בתשובה מילה מהטקסט, אבל הרעיון לא נכון.', 'A trap: it uses a word from the text, but the idea is wrong.'], P: ['זה כתוב בפסקה אחרת, לא בפסקה של השאלה.', 'This is in another paragraph, not in the one the question names.'],
   idea: ['הרעיון נכון!', 'You have the idea!'], cmp: ['השוו לתשובה הזו', 'Compare with this answer'], self: ['כתבתי את אותו רעיון?', 'Did I write the same idea?'], y: ['כן', 'Yes'], h: ['חלק', 'Partly'], n: ['לא', 'No'],
   ans: ['תשובה', 'Answer'], auto: ['המחשב בודק רק מילות מפתח. בבחינה המורה מחליט.', 'The computer checks key words only. In the exam a teacher decides.'], write1: ['כתבו משהו, ואז בדקו.', 'Write something first, then check.'], pick1: ['בחרו תשובה, ואז בדקו.', 'Choose an answer first, then check.'], pick2: ['צריך לסמן שתי תשובות.', 'Mark two answers.'],
-  prev: ['הקודם', 'Back'], next: ['הבא', 'Next'], grow: ['הטקסט', 'Text size'],
+  prev: ['הקודם', 'Back'], next: ['הבא', 'Next'],
   wt: ['כתיבה', 'Writing'], other: ['נושא אחר מהרשימה של 2027 (שאלון C)', 'Another topic from the 2027 list (paper C)'], this: ['הנושא של התרגול הזה', 'The topic of this practice'], five: ['חלק אחר חלק', 'Part by part'], one: ['דף אחד', 'One page'],
   p1: ['פתיחה: הדעה שלי', 'Opening: my opinion'], p2: ['סיבה 1 + דוגמה', 'Reason 1 + example'], p3: ['סיבה 2 + דוגמה', 'Reason 2 + example'], p4: ['הצד השני', 'The other side'], p5: ['סיכום', 'Conclusion'],
   words: ['מילים', 'words'], more: ['עוד # מילים ליעד', '# more words to reach the target'], good: ['אורך טוב', 'Good length'], long: ['ארוך מהיעד. אפשר לקצר.', 'Longer than the target. You can cut some.'], ded: ['באורך הזה יורדות # נקודות (הנחיות משרד החינוך, 2025).', 'At this length you lose # points (Ministry guidelines, 2025).'], zero: ['פחות מ־# מילים מקבל 0.', 'Under # words gets 0.'],
@@ -51,13 +55,14 @@ const LEN = { C: [[25, 30], [30, 15], [40, 10], [50, 6], [60, 3], [70, 1]], G: [
 
 /* State: saved in this browser only. */
 const KEY = 'bagrut-practice-v1';
-let S = { lang: null, size: 1, rate: 1, level: 0, sets: {} }, view = null, big = false;
+let S = { lang: null, size: 1, rate: 1, level: 0, sets: {} }, view = null, big = false, rest = false, list = false, jump = false, checked = 0; // the last five are not saved
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { } window.claude?.hot?.snapshot?.(() => S); };
 const load = d => { try { const t = JSON.parse(localStorage.getItem(KEY)); if (t?.sets) S = { ...S, ...t }; } catch { } if (d?.sets) S = { ...S, ...d }; };
 
 const set = id => SETS.find(s => s.id === id), cur = () => set(view), st = () => S.sets[view];
 const li = () => { const l = S.lang || (view && cur().paper === 'G' ? 'en' : 'he'); return l === 'he' ? 0 : 1; };
 const T = (k, n) => { const v = W[k][li()]; return n === undefined ? v : v.replace('#', n); };
+const T2 = (k, n, m) => T(k, n).replace('~', m);
 const D = () => li() ? '' : ' dir="rtl" lang="he"';
 const wrapEn = t => esc(t).replace(/[A-Za-z][A-Za-z0-9 '’.,=+:-]*[A-Za-z0-9]|[A-Za-z]/g, m => `<bdi>${m}</bdi>`);
 const both = t => /[א-ת]/.test(t) ? `<p dir="rtl" lang="he">${wrapEn(t)}</p>` : `<p>${esc(t)}</p>`;
@@ -72,6 +77,8 @@ const steps = s => {
 const asks = s => steps(s).filter(x => x.n);
 const rec = n => st().q[n] ||= { v: null, tr: [] };
 const has = r => r && (Array.isArray(r.v) ? r.v.some(x => x !== null && x !== '') : r.v !== null && r.v !== undefined);
+const fin = (s, x) => x && (x.done || (asks(s).every(k => x.q[k.n]?.done) && (!s.writing || !!x.w && (x.w.free || (x.w.parts || []).some(Boolean)))));
+const hint = (q, r) => q.he && !r.he ? 'tr' : q.w && !r.w && !r.show ? 'where' : q.w && !r.show ? 'show' : q.t.startsWith('open') ? 'giveup' : '';
 const exam = () => st().mode === 'exam' && !st().done;
 
 /* Checking */
@@ -107,17 +114,25 @@ au.onended = stop;
 const note = t => { const e = $('#note'); if (e) e.textContent = t; };
 
 /* First screen */
+const hero = ps => { // one clear thing to do: go on, or start the next practice of this level
+  const btn = (s, k, more) => `<button class="hero" data-${k === 'on' ? 'resume' : 'go'}="${s.id}"${D()}><b>${esc(T(k))}</b><span><bdi dir="ltr">Paper ${s.paper} · Practice ${s.n}${more}</bdi></span></button>`;
+  const open = SETS.filter(s => S.sets[s.id] && !fin(s, S.sets[s.id])).sort((a, b) => (S.sets[b.id].t || S.sets[b.id].at) - (S.sets[a.id].t || S.sets[a.id].at))[0];
+  if (open) return btn(open, 'on', ` · ${asks(open).filter(k => has(S.sets[open.id].q[k.n])).length}/${asks(open).length}`);
+  if (!S.level) return '';
+  const next = SETS.filter(s => ps.includes(s.paper) && !S.sets[s.id]).sort((a, b) => a.n - b.n || (a.paper < b.paper ? -1 : 1))[0];
+  return next ? btn(next, 'here', '') : '';
+};
 const home = () => {
   const lv = S.level, ps = Object.keys(PAPER).filter(p => !lv || PAPER[p].lv.includes(lv));
   $('#app').innerHTML = `<div class="home"><div class="top"><div class="in">
 <div class="head"><div><h1>English Bagrut practice</h1><p${D()}>${esc(T('sub'))}</p></div><button class="btn small" id="lang" lang="${li() ? 'he' : 'en'}">${li() ? 'עברית' : 'English'}</button></div>
-<div class="row levels" role="group" aria-label="Level">${[0, 3, 4, 5].map(n => `<button data-lv="${n}" aria-pressed="${lv === n}"${D()}>${n ? n + ' ' + esc(T('pts')) : esc(T('all'))}</button>`).join('')}</div>
+${hero(ps)}<p class="lvq"${D()}>${esc(T('lvq'))}</p><div class="row levels" role="group" aria-label="${esc(T('lvq'))}">${[0, 3, 4, 5].map(n => `<button data-lv="${n}" aria-pressed="${lv === n}"${D()}>${n ? n + ' ' + esc(T('pts')) : esc(T('all'))}</button>`).join('')}</div>
 <div class="books${lv ? ' two' : ''}"${lv === 0 ? '' : ''}>${ps.map(p => { const P = PAPER[p]; return `<section class="book"><b class="l">${p}</b><div class="m"><div class="lv"${D()}>${P.lv.join(' + ')} ${esc(T('pts'))}</div><div${D()}>${esc(T(p))}</div><div>${P.day}</div></div>
-<div class="go">${SETS.filter(s => s.paper === p).map(s => { const x = S.sets[s.id], a = asks(s).length, d = x ? asks(s).filter(k => has(x.q[k.n])).length : 0; return `<button data-go="${s.id}"${D()}><span>${esc(T('prac'))} ${s.n}</span><small>${x?.done ? esc(T('finished')) : d ? `<bdi dir="ltr">${d}/${a}</bdi>` : esc(T('begin'))}</small></button>`; }).join('')}</div></section>`; }).join('')}</div></div></div>
-<div class="band"><div class="in"><h2${D()}>${esc(T('stepsT'))}</h2><ol class="steps">${[1, 2, 3, 4, 5].map(i => { const x = W['s' + i]; return `<li><b>${x[0]}</b><span${D()}>${wrapEn(x[1 + li()])}</span></li>`; }).join('')}</ol></div></div>
-<div class="band tint"><div class="in"><h2${D()}>${esc(T('kindsT'))}</h2><div class="two">${[['c', 'CIRCLE'], ['w', 'WRITE']].map(([k, n]) => `<div class="rules"><span class="kind ${k}">${n}</span><ul${D()}>${T('k' + k).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div></div>
-<div class="band"><div class="in"><h2${D()}>${esc(T('realT'))}</h2><table class="papers">${Object.keys(REAL).map(p => `<tr><td>${p}</td><td>${REAL[p].map(u => `<a href="${OLD + u}.pdf" target="_blank" rel="noopener"${D()}>${esc(T(u[5] === '1' ? 'win' : 'sum', u.slice(0, 4)))}</a>`).join(' ')}${p === 'E' ? ` <a href="${MOE}files/Pop/0files/english/Chativa-Elyona/Bagrut/bandsLists.pdf" target="_blank" rel="noopener"${D()}>${wrapEn(T('bands'))}</a>` : ''}</td></tr>`).join('')}</table>
-<p class="fine"${D()}>${wrapEn(T('old'))}</p><p style="margin-top:14px"><a href="https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/bagrut-archives/" target="_blank" rel="noopener"${D()}>${esc(T('arch'))}</a></p><p class="fine"${D()}>${esc(T('fine'))}</p></div></div></div>`;
+<div class="go">${SETS.filter(s => s.paper === p).map(s => { const x = S.sets[s.id], a = asks(s).length, d = x ? asks(s).filter(k => has(x.q[k.n])).length : 0; return `<button data-go="${s.id}"${D()}><span>${esc(T('prac'))} ${s.n}</span><small>${fin(s, x) ? esc(T('finished')) : d ? `<bdi dir="ltr">${d}/${a}</bdi>` : esc(T('begin'))}</small></button>`; }).join('')}</div></section>`; }).join('')}</div></div></div>
+<details class="band"><summary class="in"${D()}>${esc(T('stepsT'))}</summary><div class="in"><ol class="steps">${[1, 2, 3, 4, 5].map(i => { const x = W['s' + i]; return `<li><b>${x[0]}</b><span${D()}>${wrapEn(x[1 + li()])}</span></li>`; }).join('')}</ol></div></details>
+<details class="band tint"><summary class="in"${D()}>${esc(T('kindsT'))}</summary><div class="in"><div class="two">${[['c', 'CIRCLE'], ['w', 'WRITE']].map(([k, n]) => `<div class="rules"><span class="kind ${k}">${n}</span><ul${D()}>${T('k' + k).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div></details>
+<details class="band"><summary class="in"${D()}>${esc(T('realT'))}</summary><div class="in"><table class="papers">${Object.keys(REAL).map(p => `<tr><td>${p}</td><td>${REAL[p].map(u => `<a href="${OLD + u}.pdf" target="_blank" rel="noopener"${D()}>${esc(T(u[5] === '1' ? 'win' : 'sum', u.slice(0, 4)))}</a>`).join(' ')}${p === 'E' ? ` <a href="${MOE}files/Pop/0files/english/Chativa-Elyona/Bagrut/bandsLists.pdf" target="_blank" rel="noopener"${D()}>${wrapEn(T('bands'))}</a>` : ''}</td></tr>`).join('')}</table>
+<p class="fine"${D()}>${wrapEn(T('old'))}</p><p style="margin-top:14px"><a href="https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/bagrut-archives/" target="_blank" rel="noopener"${D()}>${esc(T('arch'))}</a></p><p class="fine"${D()}>${esc(T('fine'))}</p></div></details></div>`;
 };
 
 /* Start card of one practice */
@@ -145,9 +160,9 @@ const feedback = (x, r) => {
   if (r.st === 'try') return `<div class="fb no" role="status"${D()}><b class="h">${esc(T('no'))}</b><p>${esc(T(trap))}</p></div>`;
   if (q.t === 'open' || q.t === 'open2') {
     const model = q.t === 'open' ? [q.ans].map(a => (q.leads[0] ? q.leads[0] + ' ' : '') + a) : q.ans.map((a, i) => `${i + 1}. ${q.leads[i]} ${a}`);
-    h = `<b class="h">${esc(T(r.auto ? 'idea' : 'cmp'))}</b>${model.map(m => `<p class="en" lang="en">${esc(m)}</p>`).join('')}${both(q.why)}`;
+    h = `<b class="h">${esc(T(r.auto ? 'idea' : 'cmp'))}</b>${model.map(m => `<p class="en" lang="en">${esc(m)}</p>`).join('')}`;
     if (!r.auto && has(r)) h += `<b>${esc(T('self'))}</b><div class="row">${[['ok', 'y'], ['half', 'h'], ['no', 'n']].map(([v, k]) => `<button class="btn small" data-self="${v}" aria-pressed="${r.selfd === v}"${r.selfd === v ? ' style="border-color:var(--ink)"' : ''}>${esc(T(k))}</button>`).join('')}</div>`;
-    h += `<p style="font-size:15px">${esc(T('auto'))}</p>`;
+    h += `${both(q.why)}<p style="font-size:15px">${esc(T('auto'))}</p>`;
   } else {
     h = `<b class="h">${esc(T(r.st === 'ok' ? 'yes' : r.st === 'half' ? (q.t === 'mc' ? 'half' : 'part') : 'no2'))}</b>`;
     if (trap && r.st !== 'ok' && !(q.t === 'mc' && r.st === 'half')) h += `<p>${esc(T(trap))}</p>`;
@@ -157,7 +172,7 @@ const feedback = (x, r) => {
 };
 const qHTML = x => {
   const q = x.q, r = rec(x.n), s = cur(), dis = r.done || st().done ? ' disabled' : '', circle = q.t === 'mc' || q.t === 'two' || q.t === 'match', ex = exam();
-  let h = `<div class="q"><span class="kind ${circle ? 'c' : 'w'}">${circle ? 'CIRCLE' : 'WRITE'}</span><span>Question ${x.n}${q.w ? ` · paragraph ${ROM[q.w - 1]}` : ''}<span class="wide"> · ${q.p} points</span></span><button class="btn small row" data-au="${s.id}-q${x.n}" aria-label="${esc(T('listen'))}"><span class="ic">${PLAY}</span><span class="wide"${D()}>${esc(T('listen'))}</span></button></div>`;
+  let h = `<div class="q"><span class="kind ${circle ? 'c' : 'w'}">${circle ? 'CIRCLE' : 'WRITE'}</span><span class="wide">${q.w ? `Paragraph ${ROM[q.w - 1]} · ` : ''}${q.p} points</span><button class="btn small row" data-au="${s.id}-q${x.n}" aria-label="${esc(T('listen'))}"><span class="ic">${PLAY}</span><span class="wide"${D()}>${esc(T('listen'))}</span></button>${!ex && !r.done && (q.he || q.w) ? `<button class="btn small" id="help"${D()}>${esc(T(hint(q, r) === 'giveup' ? 'giveup' : 'help'))}</button>` : ''}</div>`;
   if (q.t === 'match') {
     h += `<h3>Match three of the words to the definitions.</h3><p class="ins"${D()}>${esc(T('imat'))}</p><ul class="items">${q.items.map((w, i) => `<li><b>${i + 1}</b>${esc(w)}${r.done && !ex ? `<small lang="he">${esc(q.he[i])}</small>` : ''}</li>`).join('')}</ul>`;
     h += q.defs.map((d, j) => `<div class="def">${esc(d[0])}<div class="pick" role="group" aria-label="${esc(d[0])}">${q.items.map((_, i) => { const on = r.v?.[j] === i + 1; return `<button data-def="${j}" data-n="${i + 1}" aria-pressed="${on}"${dis} class="${r.done && !ex ? (d[1] === i + 1 ? 'good' : on ? 'bad' : '') : ''}">${i + 1}</button>`; }).join('')}</div></div>`).join('');
@@ -166,9 +181,6 @@ const qHTML = x => {
     if (q.o) h += `<div class="opts">${q.o.map((o, i) => { const on = q.t === 'two' ? (r.v || []).includes(i) : r.v === i, good = r.done && !ex && q.a.includes(i), bad = !ex && !good && (r.tr.includes(i)); return `<button class="opt${good ? ' good' : bad ? ' bad' : ''}" data-o="${i}" aria-pressed="${on}"${dis || (bad ? ' disabled' : '')}><i>${rom[i]}</i><span>${esc(o)}</span></button>`; }).join('')}</div>`;
     else h += q.leads.map((l, i) => `<div class="line"><label for="a${i}">${q.leads.length > 1 ? i + 1 + '. ' : ''}${esc(l || 'Answer:')}</label><input id="a${i}" data-a="${i}" value="${esc(r.v?.[i] || '')}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"${dis ? ' readonly' : ''}></div>`).join('');
   }
-  if (!ex && !r.done && !st().done) h += `<div class="row"${D()}><button class="btn main" id="check">${esc(T('check'))}</button>${q.w ? `<button class="btn small" id="where">${esc(T('where'))}</button><button class="btn small" id="show">${esc(T('show'))}</button>` : ''}${q.he ? `<button class="btn small" id="tr">${esc(T('tr'))}</button>` : ''}${q.t.startsWith('open') ? `<button class="btn small" id="giveup">${esc(T('giveup'))}</button>` : ''}</div>`;
-  h += `<p id="note" role="status"${D()} style="margin-top:10px;color:var(--orange);font-weight:600"></p>`;
-  if (!ex) h += feedback(x, r);
   return h;
 };
 
@@ -187,17 +199,19 @@ const meter = () => {
 };
 const topicNow = () => { const w = st().w, s = cur(); return s.paper === 'C' && w.topic >= 0 ? TOPICS[w.topic] + ' Give reasons to explain your opinion.' : s.writing.topic; };
 const wHTML = () => {
-  const s = cur(), g = s.writing, w = st().w ||= { parts: ['', '', '', '', ''], topic: -1, one: exam(), g: s.paper === 'G' }, own = w.topic < 0, ex = exam();
-  const area = (id, v, rows, ph) => `<textarea class="essay" id="${id}" rows="${rows}" placeholder="${esc(ph)}" spellcheck="false">${esc(v || '')}</textarea>`;
-  return `<div class="q"><span class="kind w">WRITE</span><span>Writing · ${g.pts} points · ${g.min}–${g.max} words</span>${own ? `<button class="btn small row" data-au="${s.id}-w" aria-label="${esc(T('listen'))}"><span class="ic">${PLAY}</span><span class="wide"${D()}>${esc(T('listen'))}</span></button>` : ''}</div>
+  const s = cur(), g = s.writing, w = st().w ||= { parts: ['', '', '', '', ''], topic: -1, one: exam(), g: s.paper === 'G' }, own = w.topic < 0, ex = exam(), i = w.at ||= 0;
+  const area = (id, v, rows) => `<textarea class="essay" id="${id}" rows="${rows}" spellcheck="false"${id === 'free' ? ' aria-label="Essay"' : ` aria-labelledby="pt"`}>${esc(v || '')}</textarea>`;
+  const links = `<div class="sec"><b${D()}>${esc(T('link'))}</b><div class="words" id="links"></div></div>`;
+  return `<div class="q"><span class="kind w">WRITE</span><span>${g.pts} points · ${g.min}–${g.max} words</span>${own ? `<button class="btn small row" data-au="${s.id}-w" aria-label="${esc(T('listen'))}"><span class="ic">${PLAY}</span><span class="wide"${D()}>${esc(T('listen'))}</span></button>` : ''}</div>
 <div class="topic"><h3>${esc(topicNow())}</h3></div>
-${s.paper === 'C' && !ex ? `<label for="topic"${D()} style="display:block">${wrapEn(T('other'))}</label><select id="topic"><option value="-1">${esc(T('this'))}</option>${TOPICS.map((t, i) => `<option value="${i}"${w.topic === i ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>` : ''}
-${ex ? '' : `<div class="row" style="margin-block:14px"${D()}><button class="btn small" data-one="0" aria-pressed="${!w.one}"${w.one ? '' : ' style="border-color:var(--orange)"'}>${esc(T('five'))}</button><button class="btn small" data-one="1" aria-pressed="${!!w.one}"${w.one ? ' style="border-color:var(--orange)"' : ''}>${esc(T('one'))}</button></div>`}
-<div style="margin-top:14px">${w.one ? area('free', w.free, 10, '') : [0, 1, 2, 3, 4].map(i => `<div class="part"><b${D()}>${esc(T('p' + (i + 1)))}</b><span>${FRAME[i]}</span>${area('w' + i, w.parts[i], 3, '')}</div>`).join('')}</div>
-<div id="meter" aria-live="off"></div>
-<div class="sec"><b${D()}>${esc(T('link'))}</b><div class="words" id="links"></div></div><div class="sec" id="tips"></div>
-${ex ? '' : own ? `<details class="sec"><summary class="btn small"${D()}>${esc(T('ideas'))}</summary><div class="two" style="margin-top:12px"><div><b${g.sides ? '' : D()}>${esc(g.sides?.[0] || T('for'))}</b><ul>${g.yes.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><b${g.sides ? '' : D()}>${esc(g.sides?.[1] || T('against'))}</b><ul>${g.no.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div></details>
-<details class="sec"><summary class="btn small"${D()}>${esc(T('model'))}</summary><p style="margin-top:12px;max-width:66ch">${esc(g.model)}</p></details>` : ''}
+${w.one ? area('free', w.free, 10) : `<div class="part"><div class="dots" aria-hidden="true">${[0, 1, 2, 3, 4].map(k => `<i class="${k === i ? 'now' : w.parts[k] ? 'full' : ''}"></i>`).join('')}</div><span${D()}>${esc(T2('partn', i + 1, 5))}</span><b id="pt"${D()}>${esc(T('p' + (i + 1)))}</b><span class="frame">${FRAME[i]}</span>${area('w' + i, w.parts[i], 4)}</div>`}
+<div id="meter" aria-live="off"></div><div class="sec" id="tips"></div>
+${ex ? links : `<details class="sec"><summary class="btn small"${D()}>${esc(T('whelp'))}</summary>${links}
+${own ? `<div class="two sec"><div><b${g.sides ? '' : D()}>${esc(g.sides?.[0] || T('for'))}</b><ul>${g.yes.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><b${g.sides ? '' : D()}>${esc(g.sides?.[1] || T('against'))}</b><ul>${g.no.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+<details class="sec"><summary class="btn small"${D()}>${esc(T('model'))}</summary><p style="margin-top:12px;max-width:66ch">${esc(g.model)}</p></details>` : ''}</details>
+<details class="sec"><summary class="btn small"${D()}>${esc(T('wopt'))}</summary>
+${s.paper === 'C' ? `<label for="topic"${D()} style="display:block;margin-top:14px">${wrapEn(T('other'))}</label><select id="topic"><option value="-1">${esc(T('this'))}</option>${TOPICS.map((t, k) => `<option value="${k}"${w.topic === k ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>` : ''}
+<div class="row" style="margin-top:14px"${D()}><button class="btn small" data-one="0" aria-pressed="${!w.one}"${w.one ? '' : ' style="border-color:var(--orange)"'}>${esc(T('five'))}</button><button class="btn small" data-one="1" aria-pressed="${!!w.one}"${w.one ? ' style="border-color:var(--orange)"' : ''}>${esc(T('one'))}</button></div></details>`}
 <div class="sec row"${D()}><button class="btn small" id="copyw">${esc(T('copy'))}</button></div><div id="copied"></div>`;
 };
 
@@ -206,16 +220,16 @@ const sums = () => { const s = cur(), o = { read: [0, 0], voc: [0, 0] }; asks(s)
 const cls = x => { const r = st().q[x.n]; if (!r) return ''; if (exam()) return has(r) ? 'ans' : ''; return r.done ? (r.st === 'self' && r.selfd ? r.selfd : r.st) : has(r) ? 'ans' : ''; };
 const endHTML = () => {
   const s = cur(), a = asks(s);
-  if (exam()) { const n = a.filter(x => !has(st().q[x.n])).length; return `<div${D()}><h3>${esc(T('end'))}</h3>${n ? `<p>${esc(T('left', n))}</p>` : ''}<div class="row" style="margin-block:16px"><button class="btn main" id="finish">${esc(T('fin'))}</button></div></div><div class="grid">${a.map(x => `<button data-q="${x.n}" class="${cls(x)}">${x.n}</button>`).join('')}</div>`; }
-  const o = sums(), tot = o.read[0] + o.voc[0], max = o.read[1] + o.voc[1], tr = {}; let wait = 0;
+  if (exam()) { const n = a.filter(x => !has(st().q[x.n])).length; return `<div${D()}><h3>${esc(T('end'))}</h3>${n ? `<p>${esc(T('left', n))}</p>` : ''}</div><div class="grid" style="margin-top:16px">${a.map(x => `<button data-q="${x.n}" class="${cls(x)}">${x.n}</button>`).join('')}</div>`; }
+  const o = sums(), tot = o.read[0] + o.voc[0], max = o.read[1] + o.voc[1], tr = {}, skipped = a.filter(x => !st().q[x.n]?.done).length; let wait = 0;
   a.forEach(x => { const r = st().q[x.n]; if (!r) return; if (r.st === 'self' && !r.selfd) wait++; if (x.q.tr) r.tr.forEach(i => { const k = x.q.tr[i]; if (k) tr[k] = (tr[k] || 0) + 1; }); });
   const top = Object.entries(tr).sort((p, q) => q[1] - p[1])[0], f = n => Math.round(n * 10) / 10;
   return `<div${D()}><h3>${esc(T('score'))}</h3><div class="score">${f(tot)}<small> / ${max}</small></div>
 ${[['read', o.read], ['voc', o.voc]].filter(([, v]) => v[1]).map(([k, v]) => `<div class="sumrow"><span${D()}>${esc(T(k))}</span><div class="meter"><i style="width:${v[0] / v[1] * 100}%"></i></div><span><bdi dir="ltr">${f(v[0])} / ${v[1]}</bdi></span></div>`).join('')}
 ${s.writing ? `<div class="sumrow"><span${D()}>${esc(T('wri'))}</span><span${D()}>${esc(T('wnote'))}</span><span>${count(essay())} ${esc(T('words'))}</span></div>` : ''}
-${wait ? `<div class="fb half"${D()}><p>${esc(T('wait', wait))}</p></div>` : ''}${top && top[1] > 1 ? `<div class="fb"${D()}><b>${esc(T('trap'))}</b><p>${esc(T('trap' + top[0], top[1]))}</p></div>` : ''}
+${skipped ? `<p style="margin-top:12px">${esc(T('left', skipped))}</p>` : ''}${wait ? `<div class="fb half"${D()}><p>${esc(T('wait', wait))}</p></div>` : ''}${top && top[1] > 1 ? `<div class="fb"${D()}><b>${esc(T('trap'))}</b><p>${esc(T('trap' + top[0], top[1]))}</p></div>` : ''}
 <div class="sec"><b${D()}>${esc(T('qs'))}</b><div class="grid">${a.map(x => `<button data-q="${x.n}" class="${cls(x)}">${x.n}</button>`).join('')}</div></div>
-</div><div class="sec row"${D()}><button class="btn main" id="copyr">${esc(T('copy'))}</button><button class="btn" id="redo">${esc(T('again'))}</button><button class="btn" id="home2">${esc(T('home'))}</button></div><div id="copied"></div>`;
+</div><div class="sec row"${D()}><button class="btn" id="copyr">${esc(T('copy'))}</button><button class="btn" id="redo">${esc(T('again'))}</button></div><div id="copied"></div>`;
 };
 const report = () => { const s = cur(), o = sums(), f = n => Math.round(n * 10) / 10, L = [`Paper ${s.paper}, practice ${s.n} (${st().mode === 'exam' ? 'test' : 'practice'})`, `Reading: ${f(o.read[0])}/${o.read[1]}`]; if (o.voc[1]) L.push(`Vocabulary: ${f(o.voc[0])}/${o.voc[1]}`); const bad = asks(s).filter(x => !['ok'].includes(cls(x))).map(x => x.n); L.push(bad.length ? `Questions to go over: ${bad.join(', ')}` : 'All questions correct'); if (s.writing && essay()) L.push('', `Writing (${count(essay())} words): ${topicNow()}`, essay()); return L.join('\n'); };
 const copy = t => { const box = $('#copied'), bad = () => { box.innerHTML = `<p${D()}>${esc(T('nocopy'))}</p><textarea class="essay" id="copybox" rows="6" readonly>${esc(t)}</textarea>`; $('#copybox').select(); }; try { navigator.clipboard.writeText(t).then(() => { box.innerHTML = `<p role="status"${D()}>${esc(T('copied'))}</p>`; }, bad); } catch { bad(); } };
@@ -223,58 +237,80 @@ const copy = t => { const box = $('#copied'), bad = () => { box.innerHTML = `<p$
 /* Runner */
 let tick;
 const limit = () => PAPER[cur().paper].min * (st().extra ? 1.25 : 1) * 60;
-const clock = () => { const e = $('#time'); if (!e || !exam()) return; const l = Math.max(0, Math.round(limit() - (Date.now() - st().at) / 1000)); e.textContent = `${Math.floor(l / 60)}:${String(l % 60).padStart(2, '0')}`; if (!l && !e.classList.contains('up')) { e.classList.add('up'); e.title = T('up'); } };
+const clock = () => { const e = $('#time span'); if (!e || !exam()) return; const l = Math.max(0, Math.round(limit() - (Date.now() - st().at) / 1000)); e.textContent = S.noclock && l ? T('clock') : `${Math.floor(l / 60)}:${String(l % 60).padStart(2, '0')}`; if (!l && !e.parentNode.classList.contains('up')) { e.parentNode.classList.add('up'); note(T('up')); } };
+const foot = (x, ss, c) => { // one main button, always in the same place
+  const b = (id, t, main) => `<button class="btn${main ? ' main' : ''}" id="${id}"${D()}>${esc(T(t))}</button>`;
+  if (rest) return b('brk', 'brk') + b('on', 'on', 1);
+  const back = `<button class="btn back" id="prev"${x.step ? '' : ' disabled'} aria-label="${esc(T('prev'))}">${BACK}</button>`;
+  if (c.k === 'end') return back + (exam() ? b('finish', 'fin', 1) : b('home2', 'home', 1));
+  if (c.n && !exam() && !rec(c.n).done) return back + b('skip', 'skip') + b('check', 'check', 1);
+  return back + b('next', c.k === 'read' ? 'toq' : 'next', 1);
+};
 const run = keep => {
-  const s = cur(), x = st(), ss = steps(s); x.step = Math.min(x.step, ss.length - 1); const c = ss[x.step], one = !(c.k === 'read' || c.k === 'q');
-  const old = keep ? $('.text')?.scrollTop : 0, w0 = keep ? $('.work')?.scrollTop : 0; if (!keep) stop();
-  const work = c.k === 'read' ? `<div${D()}><h3>${esc(T('r1'))}</h3><ul class="ins" style="padding-inline-start:22px">${['r2', 'r3', ...(s.paper === 'G' ? ['r5'] : []), 'r4'].map(k => `<li>${esc(T(k))}</li>`).join('')}</ul></div><div class="row"><button class="btn small" id="rate"${D()}>${esc(T(S.rate < 1 ? 'norm' : 'slow'))}</button></div><p id="note" role="status"${D()}></p>` : c.k === 'w' ? wHTML() : c.k === 'end' ? endHTML() : qHTML(c);
-  $('#app').innerHTML = `<div class="run"><div class="bar"><button class="tap" id="home" aria-label="${esc(T('home'))}">${BACK}</button><b>Paper ${s.paper}<span class="wide"> · Practice ${s.n}</span></b>${exam() ? '<span class="time" id="time" role="timer"></span>' : ''}${one ? '' : `<button class="tap grow" id="grow" aria-label="${esc(T('grow'))}">${svg('<path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/>')}</button>`}<button class="tap" id="size" aria-label="Text size">Aa</button><button class="tap" id="lang">${li() ? 'עב' : 'EN'}</button></div>
-<nav class="strip" aria-label="Questions">${ss.map((k, i) => `<button data-i="${i}" class="${k.n ? cls(k) : ''}"${i === x.step ? ' aria-current="step"' : ''}>${k.n || { read: s.parts.length > 1 ? 'Text ' + (k.pi + 1) : 'Text', w: 'Writing', end: 'Results' }[k.k]}</button>`).join('')}</nav>
-<main class="split${one ? ' one' : ''}${big && !one ? ' big' : ''}">${one ? '' : `<section class="text" tabindex="0" aria-label="Text">${textHTML(c.pi)}</section>`}<section class="work">${work}</section></main>
-<div class="foot"><button class="btn" id="prev"${x.step ? '' : ' disabled'}${D()}>${esc(T('prev'))}</button><button class="btn main" id="next"${x.step < ss.length - 1 ? '' : ' disabled'}${D()}>${esc(T('next'))}</button></div></div>`;
+  const s = cur(), x = st(), ss = steps(s); x.step = Math.min(x.step, ss.length - 1); const c = ss[x.step], one = rest || !(c.k === 'read' || c.k === 'q'), ex = exam(), foc = c.k === 'q' && !ex;
+  const old = keep ? $('.text')?.scrollTop : 0, w0 = keep ? $('.work')?.scrollTop : 0, was = document.activeElement?.id; if (!keep) stop();
+  const a = asks(s), did = a.filter(k => ex ? has(x.q[k.n]) : x.q[k.n]?.done).length;
+  const title = rest ? T('rest') : c.n ? T2('qof', c.n, a.length) : c.k === 'read' ? T('txt') + (s.parts.length > 1 ? ' ' + (c.pi + 1) : '') : c.k === 'w' ? T('wt') : T(ex ? 'end' : 'score');
+  const work = rest ? `<div class="rest"${D()}><h3>${esc(T('rest'))}</h3><p>${esc(T2('rest2', did, a.length))}</p><p class="ins">${esc(T('rest3'))}</p></div>` : c.k === 'read' ? `<div${D()}><h3>${esc(T('r1'))}</h3><ul class="ins" style="padding-inline-start:22px">${['r2', 'r3', ...(s.paper === 'G' ? ['r5'] : [])].map(k => `<li>${esc(T(k))}</li>`).join('')}</ul></div><div class="row"><button class="btn small" id="rate"${D()}>${esc(T(S.rate < 1 ? 'norm' : 'slow'))}</button></div>` : c.k === 'w' ? wHTML() : c.k === 'end' ? endHTML() : qHTML(c);
+  $('#app').innerHTML = `<div class="run"><div class="bar"><button class="tap" id="home" aria-label="${esc(T('home'))}">${BACK}</button><b>Paper ${s.paper}<span class="wide"> · Practice ${s.n}</span></b>${ex ? `<button class="time" id="time" aria-label="${esc(T('clockh'))}"><span role="timer"></span></button>` : ''}${one ? '' : `<button class="tap${foc ? '' : ' grow'}" id="grow" aria-pressed="${big}"${D()}>${esc(T(big && foc ? 'foc' : 'full'))}</button>`}<button class="tap" id="size" aria-label="Text size">Aa</button><button class="tap" id="lang">${li() ? 'עב' : 'EN'}</button></div>
+<div class="prog"><button id="list" aria-expanded="${list}" aria-controls="strip"${D()}><b>${esc(title)}</b><small>${esc(T('listq'))} ${list ? '▴' : '▾'}</small></button><div class="meter" role="progressbar" aria-label="${esc(title)}" aria-valuemin="0" aria-valuemax="${a.length}" aria-valuenow="${did}"><i style="width:${did / a.length * 100}%"></i></div>
+<nav class="strip" id="strip" aria-label="Questions"${list ? '' : ' hidden'}>${ss.map((k, i) => `<button data-i="${i}" class="${k.n ? cls(k) : ''}"${i === x.step ? ' aria-current="step"' : ''}>${k.n || { read: s.parts.length > 1 ? 'Text ' + (k.pi + 1) : 'Text', w: 'Writing', end: 'Results' }[k.k]}</button>`).join('')}</nav></div>
+<main class="split${one ? ' one' : ''}${big && !one ? ' big' : ''}">${one ? '' : `<section class="text${foc && !big ? ' focus' : ''}" tabindex="0" aria-label="Text">${textHTML(c.pi)}</section>`}<section class="work">${work}</section></main>
+<div class="dock"><p id="note" role="status"${D()}></p>${c.n && !ex && !rest ? feedback(c, rec(c.n)) : ''}</div><div class="foot">${foot(x, ss, c)}</div></div>`;
   document.documentElement.style.setProperty('--fs', S.size);
   if (playing) $$(`[data-au="${playing}"] .ic`).forEach(i => i.innerHTML = STOP);
-  if (c.k === 'q') { $('#par' + c.q.w).classList.add('here'); if ((rec(c.n).done || rec(c.n).show) && !exam()) mark(c.q); }
-  if (keep) { if ($('.text')) $('.text').scrollTop = old; $('.work').scrollTop = w0; } else { if (c.k === 'q') seek(c.q.w); const b = $('.strip [aria-current]'); b.parentNode.scrollLeft = b.offsetLeft - b.parentNode.clientWidth / 2 + 24; }
-  if (c.k === 'w') meter(); clearInterval(tick); if (exam()) { clock(); tick = setInterval(clock, 1000); }
+  if (c.k === 'q' && !rest) { $('#par' + c.q.w).classList.add('here'); if ((rec(c.n).done || rec(c.n).show) && !ex) mark(c.q); }
+  if (keep) { if ($('.text')) $('.text').scrollTop = old; $('.work').scrollTop = w0; } else if (c.k === 'q' && !rest) seek(c.q.w);
+  if (['check', 'next', 'on', 'help', 'list', 'grow'].includes(was)) ($('#' + was) || $('.foot .main'))?.focus({ preventScroll: true });
+  if (c.k === 'w' && !rest) meter(); clearInterval(tick); if (ex) { clock(); tick = setInterval(clock, 1000); }
 };
 const seek = w => { const t = $('.text'), p = $('#par' + w); if (t && p) t.scrollTop = p.offsetTop - t.offsetTop - 8; };
 const mark = q => q.ev.forEach(i => $(`#par${q.w} [data-s="${i}"]`)?.classList.add('mark'));
 const seeMark = () => { const t = $('.text'), m = $('.s.mark'); if (t && m) { const a = m.getBoundingClientRect(), b = t.getBoundingClientRect(); if (a.top < b.top || a.bottom > b.bottom) t.scrollTop += a.top - b.top - 20; } };
-const seeFb = () => $('.fb')?.scrollIntoView({ block: 'nearest' });
-const go = i => { st().step = i; save(); run(); };
-const route = () => { const h = location.hash.slice(1); view = set(h) ? h : null; stop(); clearInterval(tick); view ? start() : home(); scrollTo(0, 0); };
+const go = i => { const x = st(); x.step = i; x.t = Date.now(); big = rest = list = false; save(); run(); };
+const fwd = () => { // the next part of the essay, a stop after every 4 questions, or the next step
+  const x = st(), s = cur(), c = steps(s)[x.step], n = asks(s).length;
+  if (c.k === 'w' && !x.w.one && x.w.at < 4) { x.w.at++; save(); return run(); }
+  const stopHere = c.n && !exam() && !x.done && c.n % 4 === 0 && n - c.n > 1 && c.n > (x.br || 0) && asks(s).some(k => k.n <= c.n && k.n > c.n - 4 && x.q[k.n]?.done);
+  if (stopHere) x.br = c.n; go(x.step + 1); if (stopHere) { rest = true; run(); }
+};
+const route = () => { const h = location.hash.slice(1); view = set(h) ? h : null; stop(); clearInterval(tick); big = rest = list = false; if (view && jump && st()) run(); else view ? start() : home(); jump = false; scrollTo(0, 0); };
 const open = id => { if (location.hash.slice(1) === (id || 'home')) route(); else location.hash = id || 'home'; };
 
 const app = $('#app');
 app.addEventListener('click', e => {
-  const b = e.target.closest('button,.gl'); $('.tip')?.remove(); if (!b) return; const d = b.dataset;
+  const b = e.target.closest('button,.gl'); $('.tip')?.remove(); if (!b) { if ($('.text.focus') && e.target.closest('.para:not(.here)')) { big = true; run(true); } return; } const d = b.dataset;
   if (b.classList.contains('gl')) return tip(b);
   if (d.lv !== undefined) { S.level = +d.lv; save(); return home(); }
-  if (d.go) return open(d.go);
+  if (d.go) return open(d.go); if (d.resume) { jump = true; return open(d.resume); }
   if (d.au) return play(d.au);
   if (b.id === 'lang') { S.lang = li() ? 'he' : 'en'; save(); return $('.run') ? run(true) : view ? start() : home(); }
   if (b.id === 'home' || b.id === 'home2') return open();
   if (d.mode) { S.sets[view] = { mode: d.mode, step: 0, at: Date.now(), extra: $('#extra').checked, q: {}, map: [] }; save(); return run(); }
-  if (b.id === 'cont') return run(); if (b.id === 'redo') return start();
+  if (b.id === 'cont') { rest = false; return run(); } if (b.id === 'redo') return start();
   if (!$('.run')) return;
   const s = cur(), x = st(), ss = steps(s), c = ss[x.step], q = c.q, r = c.n && rec(c.n);
   if (d.i) return go(+d.i); if (d.q) return go(ss.findIndex(k => k.n === +d.q));
-  if (b.id === 'prev') return go(x.step - 1); if (b.id === 'next') return go(x.step + 1);
+  if (b.id === 'prev') { if (c.k === 'w' && !x.w.one && x.w.at) { x.w.at--; save(); return run(); } return go(x.step - 1); }
+  if (b.id === 'next') return Date.now() - checked < 400 ? undefined : fwd(); // a double tap on Check must not jump over the feedback
+  if (b.id === 'skip') return fwd(); if (b.id === 'on') { rest = false; return run(); } if (b.id === 'brk') return open();
+  if (b.id === 'list') { list = !list; return run(true); }
+  if (b.id === 'time') { S.noclock = !S.noclock; save(); return clock(); }
   if (b.id === 'size') { S.size = { 1: 1.15, 1.15: 1.3, 1.3: 1 }[S.size] || 1; save(); return document.documentElement.style.setProperty('--fs', S.size); }
-  if (b.id === 'grow') { big = !big; return $('.split').classList.toggle('big', big); }
+  if (b.id === 'grow') { big = !big; run(true); if (c.k === 'q') seek(q.w); return; }
   if (b.id === 'rate') { S.rate = S.rate < 1 ? 1 : .8; au.playbackRate = S.rate; save(); return run(true); }
   if (d.o) { const i = +d.o; if (q.t === 'mc') r.v = r.v === i ? null : i; else { const v = r.v || []; r.v = v.includes(i) ? v.filter(k => k !== i) : [...v, i].slice(-2); } if (r.st === 'try') r.st = null; save(); return run(true); }
   if (d.def) { const v = r.v || [null, null, null], n = +d.n, j = +d.def; r.v = v.map((k, i) => i === j ? (k === n ? null : n) : k === n ? null : k); save(); return run(true); }
-  if (b.id === 'where') { r.w = 1; seek(q.w); big = false; return; }
-  if (b.id === 'show') { r.show = 1; save(); mark(q); return seeMark(); }
-  if (b.id === 'tr') { r.he = !r.he; save(); $('#qhe').hidden = !r.he; return; }
+  if (b.id === 'help' && hint(q, r) !== 'giveup') { // one hint at a time: translation, paragraph, sentence
+    const k = hint(q, r) || 'show'; r[{ tr: 'he', where: 'w', show: 'show' }[k]] = 1; big = false; save(); run(true);
+    if (k === 'tr') $('.work').scrollTop = 0; else if (k === 'where') seek(q.w); else seeMark(); return note(T('h' + k, ROM[q.w - 1]));
+  }
   if (b.id === 'check') {
     if (!has(r)) return note(T(q.t.startsWith('open') ? 'write1' : 'pick1')); if (q.t === 'two' && r.v.length < 2) return note(T('pick2'));
     if (q.t === 'match' && r.v.includes(null)) return note(T('imat'));
-    grade(q, r); if (r.st === 'try') r.v = null; save(); run(true); seeMark(); return seeFb();
+    grade(q, r); if (r.st === 'try') r.v = null; else { checked = Date.now(); big = false; } save(); run(true); return r.done && seeMark();
   }
-  if (b.id === 'giveup') { grade(q, r, true); r.auto = false; if (r.st === 'ok') r.st = 'self'; r.pts = 0; save(); run(true); seeMark(); return seeFb(); }
+  if (b.id === 'help') { big = false; grade(q, r, true); r.auto = false; if (r.st === 'ok') r.st = 'self'; r.pts = 0; save(); run(true); return seeMark(); }
   if (d.self) { r.selfd = d.self; r.pts = { ok: q.p, half: q.p / 2, no: 0 }[d.self]; save(); return run(true); }
   if (b.id === 'finish') { asks(s).forEach(k => { const z = rec(k.n); z.tr = []; grade(k.q, z, true); }); x.done = true; save(); return run(); }
   if (d.one) { const w = x.w; if (+d.one && !w.free) w.free = essay(); w.one = !!+d.one; save(); return run(true); }
@@ -291,7 +327,7 @@ app.addEventListener('input', e => {
   if (t.id === 'free') st().w.free = t.value; else if (/^w\d$/.test(t.id)) st().w.parts[+t.id[1]] = t.value; else return;
   save(); meter();
 });
-app.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.dataset.a) { e.preventDefault(); $('#check') ? $('#check').click() : e.target.blur(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('gl')) { e.preventDefault(); tip(e.target); } });
+app.addEventListener('keydown', e => { if (e.key === 'Escape' && list) { list = false; run(true); } if (e.key === 'Enter' && e.target.dataset.a) { e.preventDefault(); $('#check') ? $('#check').click() : e.target.blur(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('gl')) { e.preventDefault(); tip(e.target); } });
 app.addEventListener('focusin', e => { if (e.target.dataset.a) $('.split')?.classList.add('type'); });
 app.addEventListener('focusout', e => { if (e.target.dataset.a) $('.split')?.classList.remove('type'); });
 addEventListener('hashchange', route);

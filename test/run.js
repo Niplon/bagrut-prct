@@ -25,12 +25,15 @@ function mk(ls) {
     const S = w.SETS.find(s => s.id === id), all = [...S.parts.flatMap(p => p.qs), ...(S.vocab || [])];
     const gl = $$('.gl').length; ok(w.SETS.length === 16, 'sets'); ok(gl === S.parts[0].gloss.length, `${id} gloss ${gl}/${S.parts[0].gloss.length}`);
     click('.gl'); ok($('.tip') && $('.tip').textContent, 'tip'); click('[data-au]'); await sleep(1); ok(/audio\/.*mp3/.test(w._played), 'audio');
-    let seen = 0;
-    for (let g = 0; g < 60; g++) {
+    let seen = 0, stops = 0; const fb = () => $('.dock .fb'); w.eval('{ const now = Date.now; window._skew = 0; Date.now = () => now() + window._skew; }');
+    for (let g = 0; g < 80; g++) {
+      w._skew += 1000; ok($$('.foot .main').length === 1, 'one main button');
+      if ($('#on')) { stops++; ok(mode === 'practice', 'no stops in a test'); click('#on'); }
       const cur = $('.strip [aria-current]').textContent;
       if (/^\d+$/.test(cur)) {
         seen++; const q = all[+cur - 1];
-        if (mode === 'practice') { click('#check'); ok($('#note').textContent, 'empty note ' + cur); }
+        if (mode === 'practice') { click('#check'); ok($('#note').textContent, 'empty note ' + cur); ok(!$('#next') && $('#skip'), 'check before next');
+          if (q.w) { ok($('.text.focus .para.here'), 'focus'); if (seen === 1) { click('.para:not(.here) p'); ok(!$('.text.focus'), 'full text'); } for (let k = q.he ? 3 : 2; k--;) { click('#help'); ok($('#note').textContent, 'hint ' + cur); } ok($('.s.mark') && (!q.he || !$('#qhe').hidden), 'hints ' + cur); } }
         if (q.t === 'mc') {
           if (mode === 'practice') { const bad = (q.a[0] + 1) % q.o.length; click(`[data-o="${bad}"]`); click('#check'); ok($('.fb.no'), 'retry'); ok($(`[data-o="${bad}"]`).disabled, 'bad disabled'); }
           click(`[data-o="${q.a[0]}"]`);
@@ -39,12 +42,12 @@ function mk(ls) {
         if (q.t === 'match') q.defs.forEach((d, j) => click(`[data-def="${j}"][data-n="${d[1]}"]`));
         if (q.t === 'open') type($('#a0'), q.ans.split(' / ')[0]);
         if (q.t === 'open2') { type($('#a0'), q.ans[1]); type($('#a1'), q.ans[0]); }
-        if (mode === 'practice') { click('#check'); ok($('.fb') && !$('.fb.no'), `${id} q${cur} fb`); if (q.w) ok($('.s.mark'), 'mark ' + cur); }
+        if (mode === 'practice') { click('#check'); ok(fb() && !$('.fb.no'), `${id} q${cur} fb`); click('#next'); ok($('.strip [aria-current]').textContent === cur, 'double tap'); w._skew += 1000; if (q.w) ok($('.s.mark'), 'mark ' + cur); }
         else ok(!$('.fb') && !$('#check'), 'exam no fb');
       }
       if (cur === 'Writing') {
-        if (mode === 'practice') { S.writing.model.split(/(?<=\.) /).slice(0, 5).forEach((t, i) => type($('#w' + i), t)); ok($$('#links .on').length >= 2, 'links'); click('[data-one="1"]'); ok($('#free').value.length > 50, 'free'); }
-        else type($('#free'), S.writing.model);
+        if (mode === 'practice') { S.writing.model.split(/(?<=\.) /).slice(0, 5).forEach((t, i) => { ok($$('.part textarea').length === 1, 'one part'); type($('#w' + i), t); if (i < 4) click('#next'); }); ok($$('#links .on').length >= 2, 'links'); click('[data-one="1"]'); ok($('#free').value.length > 50, 'free'); }
+        else { type($('#free'), S.writing.model); const t = $('#time').textContent; click('#time'); ok($('#time').textContent !== t, 'hide clock'); }
         ok(/\d+ \//.test($('#meter').textContent), 'meter');
       }
       if (cur === 'Results') {
@@ -53,7 +56,7 @@ function mk(ls) {
         console.log(id, mode, seen, 'questions, score', sc, $('.fb') ? $('.fb').textContent : '');
         if (mode === 'exam') ok(sc.startsWith(max + ' /'), id + ' exam full ' + sc);
         click('#copyr'); await sleep(1); if (id === 'e1' || id === 'c1') console.log(w._clip);
-        click('.grid [data-q="1"]'); ok($('.fb') && $('.s.mark'), 'review'); break;
+        click('.grid [data-q="1"]'); ok(fb() && $('.s.mark'), 'review'); ok(stops === (mode === 'exam' ? 0 : Math.floor((all.length - 2) / 4)), id + ' stops ' + stops); break;
       }
       click('#next');
     }

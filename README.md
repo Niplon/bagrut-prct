@@ -21,9 +21,11 @@ Four full practices for each paper, 100 points each, with the times and points o
 
 All texts and questions are original. They follow the format of the real papers and don't copy them. The real papers from 2024, 2025 and 2026 are linked on the first screen.
 
-**Practice mode:** check after every question. A wrong choice gets a reason (not in the paragraph, different from the text, a word trap, another paragraph) and a second try for half the points. Hints show the paragraph, the sentence, and in A and C a Hebrew translation of the question.
+**Practice mode:** check after every question. A wrong choice gets a reason (not in the paragraph, different from the text, a word trap, another paragraph) and a second try for half the points. One Help button gives one hint at a time: in A and C a Hebrew translation of the question, then the paragraph, then the sentence.
 
-**Test mode:** a clock, optional 25% extra time, no hints, checking at the end.
+**Test mode:** a clock that can be hidden, optional 25% extra time, no hints, checking at the end.
+
+**Keeping attention:** one main button that is always in the same place (Check, then Next), feedback right above it, a progress bar in place of the row of numbers, only the question's paragraph in full color, a stop after every four questions, the essay one part at a time, and one "Continue" or "Start here" button on the first screen. There are no points, streaks or animations on purpose. No student with ADHD has tried it yet.
 
 **Open answers:** the computer looks for key words and accepts small spelling mistakes. When it isn't sure, it shows a good answer and the student decides.
 
